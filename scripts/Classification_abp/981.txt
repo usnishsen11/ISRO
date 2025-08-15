@@ -1,0 +1,2429 @@
+
+Matched 584 ND/GL file pairs.
+
+ Processing matched pair 1
+L1bSc: oco2_L1bScGL_45229a_230102_B11008r_230209222554.h5
+L2ABP: oco2_L2ABPGL_45229a_230102_B11008r_230210040315.h5
+(61584,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45229a_230102_GL.nc
+
+ Processing matched pair 2
+L1bSc: oco2_L1bScGL_45231a_230102_B11008r_230209222600.h5
+L2ABP: oco2_L2ABPGL_45231a_230102_B11008r_230210040346.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45231a_230102_GL.nc
+
+ Processing matched pair 3
+L1bSc: oco2_L1bScGL_45233a_230102_B11008r_230209222602.h5
+L2ABP: oco2_L2ABPGL_45233a_230102_B11008r_230210041028.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45233a_230102_GL.nc
+
+ Processing matched pair 4
+L1bSc: oco2_L1bScGL_45235a_230102_B11008r_230209222537.h5
+L2ABP: oco2_L2ABPGL_45235a_230102_B11008r_230210041721.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45235a_230102_GL.nc
+
+ Processing matched pair 5
+L1bSc: oco2_L1bScGL_45236a_230102_B11008r_230209222535.h5
+L2ABP: oco2_L2ABPGL_45236a_230102_B11008r_230210042320.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45236a_230102_GL.nc
+
+ Processing matched pair 6
+L1bSc: oco2_L1bScGL_45237a_230102_B11008r_230209222536.h5
+L2ABP: oco2_L2ABPGL_45237a_230102_B11008r_230210042505.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45237a_230102_GL.nc
+
+ Processing matched pair 7
+L1bSc: oco2_L1bScGL_45239a_230102_B11008r_230209222638.h5
+L2ABP: oco2_L2ABPGL_45239a_230102_B11008r_230210043438.h5
+(62856,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45239a_230102_GL.nc
+
+ Processing matched pair 8
+L1bSc: oco2_L1bScGL_45240a_230102_B11008r_230209222641.h5
+L2ABP: oco2_L2ABPGL_45240a_230102_B11008r_230210043529.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45240a_230102_GL.nc
+
+ Processing matched pair 9
+L1bSc: oco2_L1bScGL_45241a_230102_B11008r_230209222642.h5
+L2ABP: oco2_L2ABPGL_45241a_230102_B11008r_230210043547.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45241a_230102_GL.nc
+
+ Processing matched pair 10
+L1bSc: oco2_L1bScGL_45242a_230103_B11008r_230209222640.h5
+L2ABP: oco2_L2ABPGL_45242a_230103_B11008r_230210043625.h5
+(71120,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45242a_230103_GL.nc
+
+ Processing matched pair 11
+L1bSc: oco2_L1bScGL_45243a_230103_B11008r_230209222643.h5
+L2ABP: oco2_L2ABPGL_45243a_230103_B11008r_230210043635.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45243a_230103_GL.nc
+
+ Processing matched pair 12
+L1bSc: oco2_L1bScGL_45245a_230103_B11008r_230209222745.h5
+L2ABP: oco2_L2ABPGL_45245a_230103_B11008r_230210044636.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45245a_230103_GL.nc
+
+ Processing matched pair 13
+L1bSc: oco2_L1bScGL_45247a_230103_B11008r_230209222739.h5
+L2ABP: oco2_L2ABPGL_45247a_230103_B11008r_230210045040.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45247a_230103_GL.nc
+
+ Processing matched pair 14
+L1bSc: oco2_L1bScGL_45249a_230103_B11008r_230209222745.h5
+L2ABP: oco2_L2ABPGL_45249a_230103_B11008r_230210045307.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45249a_230103_GL.nc
+
+ Processing matched pair 15
+L1bSc: oco2_L1bScGL_45251a_230103_B11008r_230209222746.h5
+L2ABP: oco2_L2ABPGL_45251a_230103_B11008r_230210004547.h5
+(34944,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45251a_230103_GL.nc
+
+ Processing matched pair 16
+L1bSc: oco2_L1bScGL_45253a_230103_B11008r_230209222803.h5
+L2ABP: oco2_L2ABPGL_45253a_230103_B11008r_230210050202.h5
+(37776,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45253a_230103_GL.nc
+
+ Processing matched pair 17
+L1bSc: oco2_L1bScGL_45255a_230103_B11008r_230209222852.h5
+L2ABP: oco2_L2ABPGL_45255a_230103_B11008r_230210051410.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45255a_230103_GL.nc
+
+ Processing matched pair 18
+L1bSc: oco2_L1bScGL_45256a_230103_B11008r_230209222853.h5
+L2ABP: oco2_L2ABPGL_45256a_230103_B11008r_230210051454.h5
+(71168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45256a_230103_GL.nc
+
+ Processing matched pair 19
+L1bSc: oco2_L1bScGL_45257a_230104_B11008r_230209222850.h5
+L2ABP: oco2_L2ABPGL_45257a_230104_B11008r_230210052656.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45257a_230104_GL.nc
+
+ Processing matched pair 20
+L1bSc: oco2_L1bScGL_45259a_230104_B11008r_230209222907.h5
+L2ABP: oco2_L2ABPGL_45259a_230104_B11008r_230210052842.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45259a_230104_GL.nc
+
+ Processing matched pair 21
+L1bSc: oco2_L1bScGL_45261a_230104_B11008r_230209222902.h5
+L2ABP: oco2_L2ABPGL_45261a_230104_B11008r_230210053008.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45261a_230104_GL.nc
+
+ Processing matched pair 22
+L1bSc: oco2_L1bScGL_45263a_230104_B11008r_230209222907.h5
+L2ABP: oco2_L2ABPGL_45263a_230104_B11008r_230210053131.h5
+(71112,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45263a_230104_GL.nc
+
+ Processing matched pair 23
+L1bSc: oco2_L1bScGL_45265a_230104_B11008r_230209222903.h5
+L2ABP: oco2_L2ABPGL_45265a_230104_B11008r_230210054022.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45265a_230104_GL.nc
+
+ Processing matched pair 24
+L1bSc: oco2_L1bScGL_45267a_230104_B11008r_230209222950.h5
+L2ABP: oco2_L2ABPGL_45267a_230104_B11008r_230210054425.h5
+(43512,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45267a_230104_GL.nc
+
+ Processing matched pair 25
+L1bSc: oco2_L1bScGL_45269a_230104_B11008r_230209222951.h5
+L2ABP: oco2_L2ABPGL_45269a_230104_B11008r_230210055644.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45269a_230104_GL.nc
+
+ Processing matched pair 26
+L1bSc: oco2_L1bScGL_45270a_230104_B11008r_230209223001.h5
+L2ABP: oco2_L2ABPGL_45270a_230104_B11008r_230210055739.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45270a_230104_GL.nc
+
+ Processing matched pair 27
+L1bSc: oco2_L1bScGL_45271a_230104_B11008r_230209223001.h5
+L2ABP: oco2_L2ABPGL_45271a_230104_B11008r_230210055749.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45271a_230104_GL.nc
+
+ Processing matched pair 28
+L1bSc: oco2_L1bScGL_45272a_230105_B11008r_230209223002.h5
+L2ABP: oco2_L2ABPGL_45272a_230105_B11008r_230210060213.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45272a_230105_GL.nc
+
+ Processing matched pair 29
+L1bSc: oco2_L1bScGL_45273a_230105_B11008r_230209223003.h5
+L2ABP: oco2_L2ABPGL_45273a_230105_B11008r_230210060230.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45273a_230105_GL.nc
+
+ Processing matched pair 30
+L1bSc: oco2_L1bScGL_45275a_230105_B11008r_230209223010.h5
+L2ABP: oco2_L2ABPGL_45275a_230105_B11008r_230210061028.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45275a_230105_GL.nc
+
+ Processing matched pair 31
+L1bSc: oco2_L1bScGL_45277a_230105_B11008r_230209223029.h5
+L2ABP: oco2_L2ABPGL_45277a_230105_B11008r_230210061519.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45277a_230105_GL.nc
+
+ Processing matched pair 32
+L1bSc: oco2_L1bScGL_45279a_230105_B11008r_230209223029.h5
+L2ABP: oco2_L2ABPGL_45279a_230105_B11008r_230210062044.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45279a_230105_GL.nc
+
+ Processing matched pair 33
+L1bSc: oco2_L1bScGL_45280a_230105_B11008r_230209223030.h5
+L2ABP: oco2_L2ABPGL_45280a_230105_B11008r_230210005105.h5
+(34464,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45280a_230105_GL.nc
+
+ Processing matched pair 34
+L1bSc: oco2_L1bScGL_45281a_230105_B11008r_230209223031.h5
+L2ABP: oco2_L2ABPGL_45281a_230105_B11008r_230210062332.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45281a_230105_GL.nc
+
+ Processing matched pair 35
+L1bSc: oco2_L1bScGL_45283a_230105_B11008r_230209223125.h5
+L2ABP: oco2_L2ABPGL_45283a_230105_B11008r_230210063100.h5
+(62400,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45283a_230105_GL.nc
+
+ Processing matched pair 36
+L1bSc: oco2_L1bScGL_45284a_230105_B11008r_230209223126.h5
+L2ABP: oco2_L2ABPGL_45284a_230105_B11008r_230210063211.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45284a_230105_GL.nc
+
+ Processing matched pair 37
+L1bSc: oco2_L1bScGL_45285a_230105_B11008r_230209223115.h5
+L2ABP: oco2_L2ABPGL_45285a_230105_B11008r_230210063432.h5
+(71144,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45285a_230105_GL.nc
+
+ Processing matched pair 38
+L1bSc: oco2_L1bScGL_45286a_230106_B11008r_230209223127.h5
+L2ABP: oco2_L2ABPGL_45286a_230106_B11008r_230210063514.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45286a_230106_GL.nc
+
+ Processing matched pair 39
+L1bSc: oco2_L1bScGL_45287a_230106_B11008r_230209223127.h5
+L2ABP: oco2_L2ABPGL_45287a_230106_B11008r_230210063650.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45287a_230106_GL.nc
+
+ Processing matched pair 40
+L1bSc: oco2_L1bScGL_45289a_230106_B11008r_230209223128.h5
+L2ABP: oco2_L2ABPGL_45289a_230106_B11008r_230210063837.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45289a_230106_GL.nc
+
+ Processing matched pair 41
+L1bSc: oco2_L1bScGL_45291a_230106_B11008r_230209223143.h5
+L2ABP: oco2_L2ABPGL_45291a_230106_B11008r_230210064041.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45291a_230106_GL.nc
+
+ Processing matched pair 42
+L1bSc: oco2_L1bScGL_45293a_230106_B11008r_230209223150.h5
+L2ABP: oco2_L2ABPGL_45293a_230106_B11008r_230210064435.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45293a_230106_GL.nc
+
+ Processing matched pair 43
+L1bSc: oco2_L1bScGL_45294a_230106_B11008r_230209223156.h5
+L2ABP: oco2_L2ABPGL_45294a_230106_B11008r_230210064551.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45294a_230106_GL.nc
+
+ Processing matched pair 44
+L1bSc: oco2_L1bScGL_45295a_230106_B11008r_230209223156.h5
+L2ABP: oco2_L2ABPGL_45295a_230106_B11008r_230210064622.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45295a_230106_GL.nc
+
+ Processing matched pair 45
+L1bSc: oco2_L1bScGL_45297a_230106_B11008r_230209223158.h5
+L2ABP: oco2_L2ABPGL_45297a_230106_B11008r_230210065141.h5
+(61080,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45297a_230106_GL.nc
+
+ Processing matched pair 46
+L1bSc: oco2_L1bScGL_45299a_230106_B11008r_230209223205.h5
+L2ABP: oco2_L2ABPGL_45299a_230106_B11008r_230210065239.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45299a_230106_GL.nc
+
+ Processing matched pair 47
+L1bSc: oco2_L1bScGL_45300a_230106_B11008r_230209223206.h5
+L2ABP: oco2_L2ABPGL_45300a_230106_B11008r_230210065614.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45300a_230106_GL.nc
+
+ Processing matched pair 48
+L1bSc: oco2_L1bScGL_45301a_230107_B11008r_230209223207.h5
+L2ABP: oco2_L2ABPGL_45301a_230107_B11008r_230210070718.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45301a_230107_GL.nc
+
+ Processing matched pair 49
+L1bSc: oco2_L1bScGL_45303a_230107_B11008r_230209223208.h5
+L2ABP: oco2_L2ABPGL_45303a_230107_B11008r_230210071111.h5
+(53880,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45303a_230107_GL.nc
+
+ Processing matched pair 50
+L1bSc: oco2_L1bScGL_45305a_230107_B11008r_230209223346.h5
+L2ABP: oco2_L2ABPGL_45305a_230107_B11008r_230210071510.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45305a_230107_GL.nc
+
+ Processing matched pair 51
+L1bSc: oco2_L1bScGL_45307a_230107_B11008r_230209223347.h5
+L2ABP: oco2_L2ABPGL_45307a_230107_B11008r_230210071822.h5
+(52608,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45307a_230107_GL.nc
+
+ Processing matched pair 52
+L1bSc: oco2_L1bScGL_45309a_230107_B11008r_230209223350.h5
+L2ABP: oco2_L2ABPGL_45309a_230107_B11008r_230210005454.h5
+(34008,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45309a_230107_GL.nc
+
+ Processing matched pair 53
+L1bSc: oco2_L1bScGL_45311a_230107_B11008r_230209223351.h5
+L2ABP: oco2_L2ABPGL_45311a_230107_B11008r_230210072647.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45311a_230107_GL.nc
+
+ Processing matched pair 54
+L1bSc: oco2_L1bScGL_45313a_230107_B11008r_230209223353.h5
+L2ABP: oco2_L2ABPGL_45313a_230107_B11008r_230210072817.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45313a_230107_GL.nc
+
+ Processing matched pair 55
+L1bSc: oco2_L1bScGL_45314a_230107_B11008r_230209223353.h5
+L2ABP: oco2_L2ABPGL_45314a_230107_B11008r_230210073220.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45314a_230107_GL.nc
+
+ Processing matched pair 56
+L1bSc: oco2_L1bScGL_45315a_230108_B11008r_230209223355.h5
+L2ABP: oco2_L2ABPGL_45315a_230108_B11008r_230210073305.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45315a_230108_GL.nc
+
+ Processing matched pair 57
+L1bSc: oco2_L1bScGL_45316a_230108_B11008r_230209223357.h5
+L2ABP: oco2_L2ABPGL_45316a_230108_B11008r_230209233838.h5
+(15600,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45316a_230108_GL.nc
+
+ Processing matched pair 58
+L1bSc: oco2_L1bScGL_45316b_230108_B11008r_230209223358.h5
+L2ABP: oco2_L2ABPGL_45316b_230108_B11008r_230210073346.h5
+(34536,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45316b_230108_GL.nc
+
+ Processing matched pair 59
+L1bSc: oco2_L1bScGL_45317a_230108_B11008r_230209223401.h5
+L2ABP: oco2_L2ABPGL_45317a_230108_B11008r_230210074610.h5
+(61800,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45317a_230108_GL.nc
+
+ Processing matched pair 60
+L1bSc: oco2_L1bScGL_45319a_230108_B11008r_230209223409.h5
+L2ABP: oco2_L2ABPGL_45319a_230108_B11008r_230210075300.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45319a_230108_GL.nc
+
+ Processing matched pair 61
+L1bSc: oco2_L1bScGL_45321a_230108_B11008r_230209223525.h5
+L2ABP: oco2_L2ABPGL_45321a_230108_B11008r_230210075328.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45321a_230108_GL.nc
+
+ Processing matched pair 62
+L1bSc: oco2_L1bScGL_45323a_230108_B11008r_230209223526.h5
+L2ABP: oco2_L2ABPGL_45323a_230108_B11008r_230210075347.h5
+(57792,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45323a_230108_GL.nc
+
+ Processing matched pair 63
+L1bSc: oco2_L1bScGL_45325a_230108_B11008r_230209223544.h5
+L2ABP: oco2_L2ABPGL_45325a_230108_B11008r_230210075835.h5
+(43968,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45325a_230108_GL.nc
+
+ Processing matched pair 64
+L1bSc: oco2_L1bScGL_45327a_230108_B11008r_230209223546.h5
+L2ABP: oco2_L2ABPGL_45327a_230108_B11008r_230210080144.h5
+(60168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45327a_230108_GL.nc
+
+ Processing matched pair 65
+L1bSc: oco2_L1bScGL_45328a_230108_B11008r_230209223556.h5
+L2ABP: oco2_L2ABPGL_45328a_230108_B11008r_230210080232.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45328a_230108_GL.nc
+
+ Processing matched pair 66
+L1bSc: oco2_L1bScGL_45329a_230108_B11008r_230209223547.h5
+L2ABP: oco2_L2ABPGL_45329a_230108_B11008r_230210080246.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45329a_230108_GL.nc
+
+ Processing matched pair 67
+L1bSc: oco2_L1bScGL_45330a_230109_B11008r_230209223552.h5
+L2ABP: oco2_L2ABPGL_45330a_230109_B11008r_230210080413.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45330a_230109_GL.nc
+
+ Processing matched pair 68
+L1bSc: oco2_L1bScGL_45331a_230109_B11008r_230209223557.h5
+L2ABP: oco2_L2ABPGL_45331a_230109_B11008r_230210080531.h5
+(61200,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45331a_230109_GL.nc
+
+ Processing matched pair 69
+L1bSc: oco2_L1bScGL_45333a_230109_B11008r_230209223650.h5
+L2ABP: oco2_L2ABPGL_45333a_230109_B11008r_230210081239.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45333a_230109_GL.nc
+
+ Processing matched pair 70
+L1bSc: oco2_L1bScGL_45335a_230109_B11008r_230209223651.h5
+L2ABP: oco2_L2ABPGL_45335a_230109_B11008r_230210082101.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45335a_230109_GL.nc
+
+ Processing matched pair 71
+L1bSc: oco2_L1bScGL_45337a_230109_B11008r_230209223716.h5
+L2ABP: oco2_L2ABPGL_45337a_230109_B11008r_230210082711.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45337a_230109_GL.nc
+
+ Processing matched pair 72
+L1bSc: oco2_L1bScGL_45338a_230109_B11008r_230209223720.h5
+L2ABP: oco2_L2ABPGL_45338a_230109_B11008r_230210082824.h5
+(33552,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45338a_230109_GL.nc
+
+ Processing matched pair 73
+L1bSc: oco2_L1bScGL_45339a_230109_B11008r_230209223850.h5
+L2ABP: oco2_L2ABPGL_45339a_230109_B11008r_230210082827.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45339a_230109_GL.nc
+
+ Processing matched pair 74
+L1bSc: oco2_L1bScGL_45341a_230109_B11008r_230209224016.h5
+L2ABP: oco2_L2ABPGL_45341a_230109_B11008r_230210083050.h5
+(54120,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45341a_230109_GL.nc
+
+ Processing matched pair 75
+L1bSc: oco2_L1bScGL_45342a_230109_B11008r_230209223810.h5
+L2ABP: oco2_L2ABPGL_45342a_230109_B11008r_230210083200.h5
+(71184,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45342a_230109_GL.nc
+
+ Processing matched pair 76
+L1bSc: oco2_L1bScGL_45343a_230109_B11008r_230209224133.h5
+L2ABP: oco2_L2ABPGL_45343a_230109_B11008r_230210083204.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45343a_230109_GL.nc
+
+ Processing matched pair 77
+L1bSc: oco2_L1bScGL_45344a_230110_B11008r_230209224147.h5
+L2ABP: oco2_L2ABPGL_45344a_230110_B11008r_230210083454.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45344a_230110_GL.nc
+
+ Processing matched pair 78
+L1bSc: oco2_L1bScGL_45345a_230110_B11008r_230209224226.h5
+L2ABP: oco2_L2ABPGL_45345a_230110_B11008r_230210083823.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45345a_230110_GL.nc
+
+ Processing matched pair 79
+L1bSc: oco2_L1bScGL_45347a_230110_B11008r_230209224251.h5
+L2ABP: oco2_L2ABPGL_45347a_230110_B11008r_230210084106.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45347a_230110_GL.nc
+
+ Processing matched pair 80
+L1bSc: oco2_L1bScGL_45349a_230110_B11008r_230209224321.h5
+L2ABP: oco2_L2ABPGL_45349a_230110_B11008r_230210084242.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45349a_230110_GL.nc
+
+ Processing matched pair 81
+L1bSc: oco2_L1bScGL_45351a_230110_B11008r_230209224322.h5
+L2ABP: oco2_L2ABPGL_45351a_230110_B11008r_230210084420.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45351a_230110_GL.nc
+
+ Processing matched pair 82
+L1bSc: oco2_L1bScGL_45353a_230110_B11008r_230209224435.h5
+L2ABP: oco2_L2ABPGL_45353a_230110_B11008r_230210084648.h5
+(35424,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45353a_230110_GL.nc
+
+ Processing matched pair 83
+L1bSc: oco2_L1bScGL_45355a_230110_B11008r_230209224435.h5
+L2ABP: oco2_L2ABPGL_45355a_230110_B11008r_230210084906.h5
+(37344,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45355a_230110_GL.nc
+
+ Processing matched pair 84
+L1bSc: oco2_L1bScGL_45357a_230110_B11008r_230209224450.h5
+L2ABP: oco2_L2ABPGL_45357a_230110_B11008r_230210085756.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45357a_230110_GL.nc
+
+ Processing matched pair 85
+L1bSc: oco2_L1bScGL_45358a_230110_B11008r_230209224451.h5
+L2ABP: oco2_L2ABPGL_45358a_230110_B11008r_230210090151.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45358a_230110_GL.nc
+
+ Processing matched pair 86
+L1bSc: oco2_L1bScGL_45359a_230111_B11008r_230209224451.h5
+L2ABP: oco2_L2ABPGL_45359a_230111_B11008r_230210091509.h5
+(71144,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45359a_230111_GL.nc
+
+ Processing matched pair 87
+L1bSc: oco2_L1bScGL_45361a_230111_B11008r_230209224541.h5
+L2ABP: oco2_L2ABPGL_45361a_230111_B11008r_230210091652.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45361a_230111_GL.nc
+
+ Processing matched pair 88
+L1bSc: oco2_L1bScGL_45363a_230111_B11008r_230209224542.h5
+L2ABP: oco2_L2ABPGL_45363a_230111_B11008r_230210092212.h5
+(71168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45363a_230111_GL.nc
+
+ Processing matched pair 89
+L1bSc: oco2_L1bScGL_45365a_230111_B11008r_230209224622.h5
+L2ABP: oco2_L2ABPGL_45365a_230111_B11008r_230210092854.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45365a_230111_GL.nc
+
+ Processing matched pair 90
+L1bSc: oco2_L1bScGL_45367a_230111_B11008r_230209224642.h5
+L2ABP: oco2_L2ABPGL_45367a_230111_B11008r_230210093440.h5
+(34560,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45367a_230111_GL.nc
+
+ Processing matched pair 91
+L1bSc: oco2_L1bScGL_45369a_230111_B11008r_230209224643.h5
+L2ABP: oco2_L2ABPGL_45369a_230111_B11008r_230210093614.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45369a_230111_GL.nc
+
+ Processing matched pair 92
+L1bSc: oco2_L1bScGL_45371a_230111_B11008r_230209224646.h5
+L2ABP: oco2_L2ABPGL_45371a_230111_B11008r_230210094638.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45371a_230111_GL.nc
+
+ Processing matched pair 93
+L1bSc: oco2_L1bScGL_45372a_230111_B11008r_230209224646.h5
+L2ABP: oco2_L2ABPGL_45372a_230111_B11008r_230210094719.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45372a_230111_GL.nc
+
+ Processing matched pair 94
+L1bSc: oco2_L1bScGL_45373a_230112_B11008r_230209224647.h5
+L2ABP: oco2_L2ABPGL_45373a_230112_B11008r_230210095201.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45373a_230112_GL.nc
+
+ Processing matched pair 95
+L1bSc: oco2_L1bScGL_45374a_230112_B11008r_230209224649.h5
+L2ABP: oco2_L2ABPGL_45374a_230112_B11008r_230210095417.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45374a_230112_GL.nc
+
+ Processing matched pair 96
+L1bSc: oco2_L1bScGL_45375a_230112_B11008r_230209224649.h5
+L2ABP: oco2_L2ABPGL_45375a_230112_B11008r_230210095508.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45375a_230112_GL.nc
+
+ Processing matched pair 97
+L1bSc: oco2_L1bScGL_45377a_230112_B11008r_230209224650.h5
+L2ABP: oco2_L2ABPGL_45377a_230112_B11008r_230210095633.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45377a_230112_GL.nc
+
+ Processing matched pair 98
+L1bSc: oco2_L1bScGL_45379a_230112_B11008r_230209224746.h5
+L2ABP: oco2_L2ABPGL_45379a_230112_B11008r_230210095837.h5
+(60624,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45379a_230112_GL.nc
+
+ Processing matched pair 99
+L1bSc: oco2_L1bScGL_45381a_230112_B11008r_230209224749.h5
+L2ABP: oco2_L2ABPGL_45381a_230112_B11008r_230210100131.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45381a_230112_GL.nc
+
+ Processing matched pair 100
+L1bSc: oco2_L1bScGL_45382a_230112_B11008r_230209224749.h5
+L2ABP: oco2_L2ABPGL_45382a_230112_B11008r_230210100224.h5
+(34968,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45382a_230112_GL.nc
+
+ Processing matched pair 101
+L1bSc: oco2_L1bScGL_45383a_230112_B11008r_230209224749.h5
+L2ABP: oco2_L2ABPGL_45383a_230112_B11008r_230210100311.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45383a_230112_GL.nc
+
+ Processing matched pair 102
+L1bSc: oco2_L1bScGL_45385a_230112_B11008r_230209224840.h5
+L2ABP: oco2_L2ABPGL_45385a_230112_B11008r_230210100331.h5
+(61944,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45385a_230112_GL.nc
+
+ Processing matched pair 103
+L1bSc: oco2_L1bScGL_45387a_230112_B11008r_230209224924.h5
+L2ABP: oco2_L2ABPGL_45387a_230112_B11008r_230210100434.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45387a_230112_GL.nc
+
+ Processing matched pair 104
+L1bSc: oco2_L1bScGL_45388a_230113_B11008r_230209224924.h5
+L2ABP: oco2_L2ABPGL_45388a_230113_B11008r_230210100725.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45388a_230113_GL.nc
+
+ Processing matched pair 105
+L1bSc: oco2_L1bScGL_45389a_230113_B11008r_230209224924.h5
+L2ABP: oco2_L2ABPGL_45389a_230113_B11008r_230210100801.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45389a_230113_GL.nc
+
+ Processing matched pair 106
+L1bSc: oco2_L1bScGL_45391a_230113_B11008r_230209224930.h5
+L2ABP: oco2_L2ABPGL_45391a_230113_B11008r_230210101420.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45391a_230113_GL.nc
+
+ Processing matched pair 107
+L1bSc: oco2_L1bScGL_45393a_230113_B11008r_230209224941.h5
+L2ABP: oco2_L2ABPGL_45393a_230113_B11008r_230210102019.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45393a_230113_GL.nc
+
+ Processing matched pair 108
+L1bSc: oco2_L1bScGL_45395a_230113_B11008r_230209224941.h5
+L2ABP: oco2_L2ABPGL_45395a_230113_B11008r_230210102949.h5
+(23568,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45395a_230113_GL.nc
+
+ Processing matched pair 109
+L1bSc: oco2_L1bScGL_45395b_230113_B11008r_230209224949.h5
+L2ABP: oco2_L2ABPGL_45395b_230113_B11008r_230210103041.h5
+(26736,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45395b_230113_GL.nc
+
+ Processing matched pair 110
+L1bSc: oco2_L1bScGL_45396a_230113_B11008r_230209225029.h5
+L2ABP: oco2_L2ABPGL_45396a_230113_B11008r_230210103401.h5
+(34152,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45396a_230113_GL.nc
+
+ Processing matched pair 111
+L1bSc: oco2_L1bScGL_45397a_230113_B11008r_230209225107.h5
+L2ABP: oco2_L2ABPGL_45397a_230113_B11008r_230210103411.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45397a_230113_GL.nc
+
+ Processing matched pair 112
+L1bSc: oco2_L1bScGL_45399a_230113_B11008r_230209225125.h5
+L2ABP: oco2_L2ABPGL_45399a_230113_B11008r_230210103539.h5
+(62472,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45399a_230113_GL.nc
+
+ Processing matched pair 113
+L1bSc: oco2_L1bScGL_45400a_230113_B11008r_230209225127.h5
+L2ABP: oco2_L2ABPGL_45400a_230113_B11008r_230210104006.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45400a_230113_GL.nc
+
+ Processing matched pair 114
+L1bSc: oco2_L1bScGL_45401a_230113_B11008r_230209225151.h5
+L2ABP: oco2_L2ABPGL_45401a_230113_B11008r_230210104155.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45401a_230113_GL.nc
+
+ Processing matched pair 115
+L1bSc: oco2_L1bScGL_45402a_230113_B11008r_230209225250.h5
+L2ABP: oco2_L2ABPGL_45402a_230113_B11008r_230210104535.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45402a_230113_GL.nc
+
+ Processing matched pair 116
+L1bSc: oco2_L1bScGL_45403a_230114_B11008r_230209225307.h5
+L2ABP: oco2_L2ABPGL_45403a_230114_B11008r_230210104612.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45403a_230114_GL.nc
+
+ Processing matched pair 117
+L1bSc: oco2_L1bScGL_45405a_230114_B11008r_230209225324.h5
+L2ABP: oco2_L2ABPGL_45405a_230114_B11008r_230210104747.h5
+(71112,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45405a_230114_GL.nc
+
+ Processing matched pair 118
+L1bSc: oco2_L1bScGL_45407a_230114_B11008r_230209225325.h5
+L2ABP: oco2_L2ABPGL_45407a_230114_B11008r_230210105738.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45407a_230114_GL.nc
+
+ Processing matched pair 119
+L1bSc: oco2_L1bScGL_45409a_230114_B11008r_230209225453.h5
+L2ABP: oco2_L2ABPGL_45409a_230114_B11008r_230210105929.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45409a_230114_GL.nc
+
+ Processing matched pair 120
+L1bSc: oco2_L1bScGL_45411a_230114_B11008r_230209225625.h5
+L2ABP: oco2_L2ABPGL_45411a_230114_B11008r_230210110138.h5
+(34680,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45411a_230114_GL.nc
+
+ Processing matched pair 121
+L1bSc: oco2_L1bScGL_45413a_230114_B11008r_230209225725.h5
+L2ABP: oco2_L2ABPGL_45413a_230114_B11008r_230210110425.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45413a_230114_GL.nc
+
+ Processing matched pair 122
+L1bSc: oco2_L1bScGL_45415a_230114_B11008r_230209225819.h5
+L2ABP: oco2_L2ABPGL_45415a_230114_B11008r_230210110450.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45415a_230114_GL.nc
+
+ Processing matched pair 123
+L1bSc: oco2_L1bScGL_45416a_230114_B11008r_230209225828.h5
+L2ABP: oco2_L2ABPGL_45416a_230114_B11008r_230210110504.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45416a_230114_GL.nc
+
+ Processing matched pair 124
+L1bSc: oco2_L1bScGL_45417a_230115_B11008r_230209225828.h5
+L2ABP: oco2_L2ABPGL_45417a_230115_B11008r_230210111017.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45417a_230115_GL.nc
+
+ Processing matched pair 125
+L1bSc: oco2_L1bScGL_45418a_230115_B11008r_230209225829.h5
+L2ABP: oco2_L2ABPGL_45418a_230115_B11008r_230210111124.h5
+(71168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45418a_230115_GL.nc
+
+ Processing matched pair 126
+L1bSc: oco2_L1bScGL_45419a_230115_B11008r_230209225829.h5
+L2ABP: oco2_L2ABPGL_45419a_230115_B11008r_230210111303.h5
+(61176,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45419a_230115_GL.nc
+
+ Processing matched pair 127
+L1bSc: oco2_L1bScGL_45421a_230115_B11008r_230209225917.h5
+L2ABP: oco2_L2ABPGL_45421a_230115_B11008r_230210111601.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45421a_230115_GL.nc
+
+ Processing matched pair 128
+L1bSc: oco2_L1bScGL_45423a_230115_B11008r_230209225945.h5
+L2ABP: oco2_L2ABPGL_45423a_230115_B11008r_230210111621.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45423a_230115_GL.nc
+
+ Processing matched pair 129
+L1bSc: oco2_L1bScGL_45425a_230115_B11008r_230209230305.h5
+L2ABP: oco2_L2ABPGL_45425a_230115_B11008r_230210112300.h5
+(33912,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45425a_230115_GL.nc
+
+ Processing matched pair 130
+L1bSc: oco2_L1bScGL_45427a_230115_B11008r_230209230501.h5
+L2ABP: oco2_L2ABPGL_45427a_230115_B11008r_230210112718.h5
+(63120,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45427a_230115_GL.nc
+
+ Processing matched pair 131
+L1bSc: oco2_L1bScGL_45429a_230115_B11008r_230209230714.h5
+L2ABP: oco2_L2ABPGL_45429a_230115_B11008r_230210113810.h5
+(59520,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45429a_230115_GL.nc
+
+ Processing matched pair 132
+L1bSc: oco2_L1bScGL_45430a_230115_B11008r_230209230715.h5
+L2ABP: oco2_L2ABPGL_45430a_230115_B11008r_230210115450.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45430a_230115_GL.nc
+
+ Processing matched pair 133
+L1bSc: oco2_L1bScGL_45431a_230115_B11008r_230209230731.h5
+L2ABP: oco2_L2ABPGL_45431a_230115_B11008r_230210115450.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45431a_230115_GL.nc
+
+ Processing matched pair 134
+L1bSc: oco2_L1bScGL_45432a_230116_B11008r_230209230909.h5
+L2ABP: oco2_L2ABPGL_45432a_230116_B11008r_230210115503.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45432a_230116_GL.nc
+
+ Processing matched pair 135
+L1bSc: oco2_L1bScGL_45433a_230116_B11008r_230209230909.h5
+L2ABP: oco2_L2ABPGL_45433a_230116_B11008r_230210115541.h5
+(60624,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45433a_230116_GL.nc
+
+ Processing matched pair 136
+L1bSc: oco2_L1bScGL_45435a_230116_B11008r_230209230945.h5
+L2ABP: oco2_L2ABPGL_45435a_230116_B11008r_230210120000.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45435a_230116_GL.nc
+
+ Processing matched pair 137
+L1bSc: oco2_L1bScGL_45437a_230116_B11008r_230209230945.h5
+L2ABP: oco2_L2ABPGL_45437a_230116_B11008r_230210120410.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45437a_230116_GL.nc
+
+ Processing matched pair 138
+L1bSc: oco2_L1bScGL_45439a_230116_B11008r_230209231004.h5
+L2ABP: oco2_L2ABPGL_45439a_230116_B11008r_230210120624.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45439a_230116_GL.nc
+
+ Processing matched pair 139
+L1bSc: oco2_L1bScGL_45440a_230116_B11008r_230209231005.h5
+L2ABP: oco2_L2ABPGL_45440a_230116_B11008r_230210120734.h5
+(34416,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45440a_230116_GL.nc
+
+ Processing matched pair 140
+L1bSc: oco2_L1bScGL_45441a_230116_B11008r_230209231005.h5
+L2ABP: oco2_L2ABPGL_45441a_230116_B11008r_230210120857.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45441a_230116_GL.nc
+
+ Processing matched pair 141
+L1bSc: oco2_L1bScGL_45443a_230116_B11008r_230209231038.h5
+L2ABP: oco2_L2ABPGL_45443a_230116_B11008r_230210120948.h5
+(62592,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45443a_230116_GL.nc
+
+ Processing matched pair 142
+L1bSc: oco2_L1bScGL_45444a_230116_B11008r_230209231038.h5
+L2ABP: oco2_L2ABPGL_45444a_230116_B11008r_230210121908.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45444a_230116_GL.nc
+
+ Processing matched pair 143
+L1bSc: oco2_L1bScGL_45445a_230116_B11008r_230209231052.h5
+L2ABP: oco2_L2ABPGL_45445a_230116_B11008r_230210121928.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45445a_230116_GL.nc
+
+ Processing matched pair 144
+L1bSc: oco2_L1bScGL_45446a_230117_B11008r_230209231118.h5
+L2ABP: oco2_L2ABPGL_45446a_230117_B11008r_230210122000.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45446a_230117_GL.nc
+
+ Processing matched pair 145
+L1bSc: oco2_L1bScGL_45447a_230117_B11008r_230209231125.h5
+L2ABP: oco2_L2ABPGL_45447a_230117_B11008r_230210122005.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45447a_230117_GL.nc
+
+ Processing matched pair 146
+L1bSc: oco2_L1bScGL_45449a_230117_B11008r_230209231311.h5
+L2ABP: oco2_L2ABPGL_45449a_230117_B11008r_230210122533.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45449a_230117_GL.nc
+
+ Processing matched pair 147
+L1bSc: oco2_L1bScGL_45451a_230117_B11008r_230209231352.h5
+L2ABP: oco2_L2ABPGL_45451a_230117_B11008r_230210123006.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45451a_230117_GL.nc
+
+ Processing matched pair 148
+L1bSc: oco2_L1bScGL_45453a_230117_B11008r_230209231429.h5
+L2ABP: oco2_L2ABPGL_45453a_230117_B11008r_230210123409.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45453a_230117_GL.nc
+
+ Processing matched pair 149
+L1bSc: oco2_L1bScGL_45455a_230117_B11008r_230209231533.h5
+L2ABP: oco2_L2ABPGL_45455a_230117_B11008r_230210123719.h5
+(71144,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45455a_230117_GL.nc
+
+ Processing matched pair 150
+L1bSc: oco2_L1bScGL_45457a_230117_B11008r_230209231659.h5
+L2ABP: oco2_L2ABPGL_45457a_230117_B11008r_230210124255.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45457a_230117_GL.nc
+
+ Processing matched pair 151
+L1bSc: oco2_L1bScGL_45459a_230117_B11008r_230209231659.h5
+L2ABP: oco2_L2ABPGL_45459a_230117_B11008r_230210124430.h5
+(71144,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45459a_230117_GL.nc
+
+ Processing matched pair 152
+L1bSc: oco2_L1bScGL_45460a_230117_B11008r_230209231659.h5
+L2ABP: oco2_L2ABPGL_45460a_230117_B11008r_230210124639.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45460a_230117_GL.nc
+
+ Processing matched pair 153
+L1bSc: oco2_L1bScGL_45461a_230118_B11008r_230209231720.h5
+L2ABP: oco2_L2ABPGL_45461a_230118_B11008r_230210124825.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45461a_230118_GL.nc
+
+ Processing matched pair 154
+L1bSc: oco2_L1bScGL_45463a_230118_B11008r_230209231821.h5
+L2ABP: oco2_L2ABPGL_45463a_230118_B11008r_230210125013.h5
+(62016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45463a_230118_GL.nc
+
+ Processing matched pair 155
+L1bSc: oco2_L1bScGL_45465a_230118_B11008r_230209231913.h5
+L2ABP: oco2_L2ABPGL_45465a_230118_B11008r_230210125506.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45465a_230118_GL.nc
+
+ Processing matched pair 156
+L1bSc: oco2_L1bScGL_45467a_230118_B11008r_230209232024.h5
+L2ABP: oco2_L2ABPGL_45467a_230118_B11008r_230210125944.h5
+(71184,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45467a_230118_GL.nc
+
+ Processing matched pair 157
+L1bSc: oco2_L1bScGL_45469a_230118_B11008r_230209232024.h5
+L2ABP: oco2_L2ABPGL_45469a_230118_B11008r_230210130226.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45469a_230118_GL.nc
+
+ Processing matched pair 158
+L1bSc: oco2_L1bScGL_45471a_230118_B11008r_230209232158.h5
+L2ABP: oco2_L2ABPGL_45471a_230118_B11008r_230210130315.h5
+(42504,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45471a_230118_GL.nc
+
+ Processing matched pair 159
+L1bSc: oco2_L1bScGL_45473a_230118_B11008r_230209232237.h5
+L2ABP: oco2_L2ABPGL_45473a_230118_B11008r_230210130412.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45473a_230118_GL.nc
+
+ Processing matched pair 160
+L1bSc: oco2_L1bScGL_45474a_230118_B11008r_230209232251.h5
+L2ABP: oco2_L2ABPGL_45474a_230118_B11008r_230210130412.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45474a_230118_GL.nc
+
+ Processing matched pair 161
+L1bSc: oco2_L1bScGL_45475a_230119_B11008r_230209232256.h5
+L2ABP: oco2_L2ABPGL_45475a_230119_B11008r_230210130421.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45475a_230119_GL.nc
+
+ Processing matched pair 162
+L1bSc: oco2_L1bScGL_45476a_230119_B11008r_230209232309.h5
+L2ABP: oco2_L2ABPGL_45476a_230119_B11008r_230210130457.h5
+(71144,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45476a_230119_GL.nc
+
+ Processing matched pair 163
+L1bSc: oco2_L1bScGL_45477a_230119_B11008r_230209232309.h5
+L2ABP: oco2_L2ABPGL_45477a_230119_B11008r_230210130536.h5
+(59376,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45477a_230119_GL.nc
+
+ Processing matched pair 164
+L1bSc: oco2_L1bScGL_45479a_230119_B11008r_230209232318.h5
+L2ABP: oco2_L2ABPGL_45479a_230119_B11008r_230210130757.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45479a_230119_GL.nc
+
+ Processing matched pair 165
+L1bSc: oco2_L1bScGL_45481a_230119_B11008r_230209232447.h5
+L2ABP: oco2_L2ABPGL_45481a_230119_B11008r_230210130953.h5
+(60000,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45481a_230119_GL.nc
+
+ Processing matched pair 166
+L1bSc: oco2_L1bScGL_45483a_230119_B11008r_230209232630.h5
+L2ABP: oco2_L2ABPGL_45483a_230119_B11008r_230210131216.h5
+(57288,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45483a_230119_GL.nc
+
+ Processing matched pair 167
+L1bSc: oco2_L1bScGL_45484a_230119_B11008r_230209232654.h5
+L2ABP: oco2_L2ABPGL_45484a_230119_B11008r_230210131306.h5
+(36048,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45484a_230119_GL.nc
+
+ Processing matched pair 168
+L1bSc: oco2_L1bScGL_45485a_230119_B11008r_230209232703.h5
+L2ABP: oco2_L2ABPGL_45485a_230119_B11008r_230210131455.h5
+(63024,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45485a_230119_GL.nc
+
+ Processing matched pair 169
+L1bSc: oco2_L1bScGL_45487a_230119_B11008r_230209232748.h5
+L2ABP: oco2_L2ABPGL_45487a_230119_B11008r_230210131708.h5
+(61296,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45487a_230119_GL.nc
+
+ Processing matched pair 170
+L1bSc: oco2_L1bScGL_45488a_230119_B11008r_230209232928.h5
+L2ABP: oco2_L2ABPGL_45488a_230119_B11008r_230210131819.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45488a_230119_GL.nc
+
+ Processing matched pair 171
+L1bSc: oco2_L1bScGL_45489a_230119_B11008r_230209232942.h5
+L2ABP: oco2_L2ABPGL_45489a_230119_B11008r_230210131829.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45489a_230119_GL.nc
+
+ Processing matched pair 172
+L1bSc: oco2_L1bScGL_45490a_230120_B11008r_230209232957.h5
+L2ABP: oco2_L2ABPGL_45490a_230120_B11008r_230210132001.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45490a_230120_GL.nc
+
+ Processing matched pair 173
+L1bSc: oco2_L1bScGL_45491a_230120_B11008r_230209233028.h5
+L2ABP: oco2_L2ABPGL_45491a_230120_B11008r_230210132005.h5
+(63264,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45491a_230120_GL.nc
+
+ Processing matched pair 174
+L1bSc: oco2_L1bScGL_45493a_230120_B11008r_230209233244.h5
+L2ABP: oco2_L2ABPGL_45493a_230120_B11008r_230210132111.h5
+(71112,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45493a_230120_GL.nc
+
+ Processing matched pair 175
+L1bSc: oco2_L1bScGL_45495a_230120_B11008r_230209233254.h5
+L2ABP: oco2_L2ABPGL_45495a_230120_B11008r_230210132223.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45495a_230120_GL.nc
+
+ Processing matched pair 176
+L1bSc: oco2_L1bScGL_45497a_230120_B11008r_230209233322.h5
+L2ABP: oco2_L2ABPGL_45497a_230120_B11008r_230210132428.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45497a_230120_GL.nc
+
+ Processing matched pair 177
+L1bSc: oco2_L1bScGL_45498a_230120_B11008r_230209233337.h5
+L2ABP: oco2_L2ABPGL_45498a_230120_B11008r_230210132641.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45498a_230120_GL.nc
+
+ Processing matched pair 178
+L1bSc: oco2_L1bScGL_45499a_230120_B11008r_230209233400.h5
+L2ABP: oco2_L2ABPGL_45499a_230120_B11008r_230210132936.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45499a_230120_GL.nc
+
+ Processing matched pair 179
+L1bSc: oco2_L1bScGL_45501a_230120_B11008r_230209233438.h5
+L2ABP: oco2_L2ABPGL_45501a_230120_B11008r_230210133309.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45501a_230120_GL.nc
+
+ Processing matched pair 180
+L1bSc: oco2_L1bScGL_45502a_230120_B11008r_230209233438.h5
+L2ABP: oco2_L2ABPGL_45502a_230120_B11008r_230210133405.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45502a_230120_GL.nc
+
+ Processing matched pair 181
+L1bSc: oco2_L1bScGL_45503a_230120_B11008r_230209233438.h5
+L2ABP: oco2_L2ABPGL_45503a_230120_B11008r_230210133537.h5
+(71112,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45503a_230120_GL.nc
+
+ Processing matched pair 182
+L1bSc: oco2_L1bScGL_45504a_230120_B11008r_230209233442.h5
+L2ABP: oco2_L2ABPGL_45504a_230120_B11008r_230210134641.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45504a_230120_GL.nc
+
+ Processing matched pair 183
+L1bSc: oco2_L1bScGL_45505a_230121_B11008r_230209233453.h5
+L2ABP: oco2_L2ABPGL_45505a_230121_B11008r_230210134753.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45505a_230121_GL.nc
+
+ Processing matched pair 184
+L1bSc: oco2_L1bScGL_45507a_230121_B11008r_230209233529.h5
+L2ABP: oco2_L2ABPGL_45507a_230121_B11008r_230210135259.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45507a_230121_GL.nc
+
+ Processing matched pair 185
+L1bSc: oco2_L1bScGL_45509a_230121_B11008r_230209233530.h5
+L2ABP: oco2_L2ABPGL_45509a_230121_B11008r_230210135539.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45509a_230121_GL.nc
+
+ Processing matched pair 186
+L1bSc: oco2_L1bScGL_45511a_230121_B11008r_230209233637.h5
+L2ABP: oco2_L2ABPGL_45511a_230121_B11008r_230210135554.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45511a_230121_GL.nc
+
+ Processing matched pair 187
+L1bSc: oco2_L1bScGL_45513a_230121_B11008r_230209233846.h5
+L2ABP: oco2_L2ABPGL_45513a_230121_B11008r_230210135801.h5
+(35760,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45513a_230121_GL.nc
+
+ Processing matched pair 188
+L1bSc: oco2_L1bScGL_45515a_230121_B11008r_230209233849.h5
+L2ABP: oco2_L2ABPGL_45515a_230121_B11008r_230210140314.h5
+(49968,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45515a_230121_GL.nc
+
+ Processing matched pair 189
+L1bSc: oco2_L1bScGL_45517a_230121_B11008r_230209234201.h5
+L2ABP: oco2_L2ABPGL_45517a_230121_B11008r_230210141225.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45517a_230121_GL.nc
+
+ Processing matched pair 190
+L1bSc: oco2_L1bScGL_45518a_230121_B11008r_230209234352.h5
+L2ABP: oco2_L2ABPGL_45518a_230121_B11008r_230210141528.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45518a_230121_GL.nc
+
+ Processing matched pair 191
+L1bSc: oco2_L1bScGL_45519a_230122_B11008r_230209234552.h5
+L2ABP: oco2_L2ABPGL_45519a_230122_B11008r_230210141544.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45519a_230122_GL.nc
+
+ Processing matched pair 192
+L1bSc: oco2_L1bScGL_45520a_230122_B11008r_230209234604.h5
+L2ABP: oco2_L2ABPGL_45520a_230122_B11008r_230210141640.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45520a_230122_GL.nc
+
+ Processing matched pair 193
+L1bSc: oco2_L1bScGL_45521a_230122_B11008r_230209234604.h5
+L2ABP: oco2_L2ABPGL_45521a_230122_B11008r_230210141829.h5
+(60360,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45521a_230122_GL.nc
+
+ Processing matched pair 194
+L1bSc: oco2_L1bScGL_45523a_230122_B11008r_230209234854.h5
+L2ABP: oco2_L2ABPGL_45523a_230122_B11008r_230210142116.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45523a_230122_GL.nc
+
+ Processing matched pair 195
+L1bSc: oco2_L1bScGL_45525a_230122_B11008r_230209234922.h5
+L2ABP: oco2_L2ABPGL_45525a_230122_B11008r_230210142216.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45525a_230122_GL.nc
+
+ Processing matched pair 196
+L1bSc: oco2_L1bScGL_45527a_230122_B11008r_230209235110.h5
+L2ABP: oco2_L2ABPGL_45527a_230122_B11008r_230210142829.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45527a_230122_GL.nc
+
+ Processing matched pair 197
+L1bSc: oco2_L1bScGL_45529a_230122_B11008r_230209235158.h5
+L2ABP: oco2_L2ABPGL_45529a_230122_B11008r_230210143120.h5
+(42576,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45529a_230122_GL.nc
+
+ Processing matched pair 198
+L1bSc: oco2_L1bScGL_45531a_230122_B11008r_230209235159.h5
+L2ABP: oco2_L2ABPGL_45531a_230122_B11008r_230210143342.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45531a_230122_GL.nc
+
+ Processing matched pair 199
+L1bSc: oco2_L1bScGL_45532a_230122_B11008r_230209235441.h5
+L2ABP: oco2_L2ABPGL_45532a_230122_B11008r_230210143406.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45532a_230122_GL.nc
+
+ Processing matched pair 200
+L1bSc: oco2_L1bScGL_45533a_230122_B11008r_230209235520.h5
+L2ABP: oco2_L2ABPGL_45533a_230122_B11008r_230210143444.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45533a_230122_GL.nc
+
+ Processing matched pair 201
+L1bSc: oco2_L1bScGL_45534a_230123_B11008r_230209235704.h5
+L2ABP: oco2_L2ABPGL_45534a_230123_B11008r_230210143511.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45534a_230123_GL.nc
+
+ Processing matched pair 202
+L1bSc: oco2_L1bScGL_45535a_230123_B11008r_230209235729.h5
+L2ABP: oco2_L2ABPGL_45535a_230123_B11008r_230210143530.h5
+(59832,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45535a_230123_GL.nc
+
+ Processing matched pair 203
+L1bSc: oco2_L1bScGL_45537a_230123_B11008r_230210000220.h5
+L2ABP: oco2_L2ABPGL_45537a_230123_B11008r_230210144430.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45537a_230123_GL.nc
+
+ Processing matched pair 204
+L1bSc: oco2_L1bScGL_45539a_230123_B11008r_230210000457.h5
+L2ABP: oco2_L2ABPGL_45539a_230123_B11008r_230210144515.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45539a_230123_GL.nc
+
+ Processing matched pair 205
+L1bSc: oco2_L1bScGL_45541a_230123_B11008r_230210001636.h5
+L2ABP: oco2_L2ABPGL_45541a_230123_B11008r_230210144812.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45541a_230123_GL.nc
+
+ Processing matched pair 206
+L1bSc: oco2_L1bScGL_45542a_230123_B11008r_230210001933.h5
+L2ABP: oco2_L2ABPGL_45542a_230123_B11008r_230210144921.h5
+(35472,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45542a_230123_GL.nc
+
+ Processing matched pair 207
+L1bSc: oco2_L1bScGL_45543a_230123_B11008r_230210001953.h5
+L2ABP: oco2_L2ABPGL_45543a_230123_B11008r_230210144942.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45543a_230123_GL.nc
+
+ Processing matched pair 208
+L1bSc: oco2_L1bScGL_45545a_230123_B11008r_230210001953.h5
+L2ABP: oco2_L2ABPGL_45545a_230123_B11008r_230210145012.h5
+(61872,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45545a_230123_GL.nc
+
+ Processing matched pair 209
+L1bSc: oco2_L1bScGL_45546a_230123_B11008r_230210002506.h5
+L2ABP: oco2_L2ABPGL_45546a_230123_B11008r_230210145047.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45546a_230123_GL.nc
+
+ Processing matched pair 210
+L1bSc: oco2_L1bScGL_45547a_230123_B11008r_230210002744.h5
+L2ABP: oco2_L2ABPGL_45547a_230123_B11008r_230210145156.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45547a_230123_GL.nc
+
+ Processing matched pair 211
+L1bSc: oco2_L1bScGL_45548a_230124_B11008r_230210002746.h5
+L2ABP: oco2_L2ABPGL_45548a_230124_B11008r_230210145234.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45548a_230124_GL.nc
+
+ Processing matched pair 212
+L1bSc: oco2_L1bScGL_45549a_230124_B11008r_230210002823.h5
+L2ABP: oco2_L2ABPGL_45549a_230124_B11008r_230210145258.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45549a_230124_GL.nc
+
+ Processing matched pair 213
+L1bSc: oco2_L1bScGL_45551a_230124_B11008r_230210003231.h5
+L2ABP: oco2_L2ABPGL_45551a_230124_B11008r_230210145425.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45551a_230124_GL.nc
+
+ Processing matched pair 214
+L1bSc: oco2_L1bScGL_45553a_230124_B11008r_230210003435.h5
+L2ABP: oco2_L2ABPGL_45553a_230124_B11008r_230210145512.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45553a_230124_GL.nc
+
+ Processing matched pair 215
+L1bSc: oco2_L1bScGL_45555a_230124_B11008r_230210003436.h5
+L2ABP: oco2_L2ABPGL_45555a_230124_B11008r_230210145550.h5
+(52584,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45555a_230124_GL.nc
+
+ Processing matched pair 216
+L1bSc: oco2_L1bScGL_45557a_230124_B11008r_230210004032.h5
+L2ABP: oco2_L2ABPGL_45557a_230124_B11008r_230210150105.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45557a_230124_GL.nc
+
+ Processing matched pair 217
+L1bSc: oco2_L1bScGL_45559a_230124_B11008r_230210004222.h5
+L2ABP: oco2_L2ABPGL_45559a_230124_B11008r_230210150233.h5
+(60168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45559a_230124_GL.nc
+
+ Processing matched pair 218
+L1bSc: oco2_L1bScGL_45561a_230124_B11008r_230210004416.h5
+L2ABP: oco2_L2ABPGL_45561a_230124_B11008r_230210150418.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45561a_230124_GL.nc
+
+ Processing matched pair 219
+L1bSc: oco2_L1bScGL_45562a_230124_B11008r_230210004454.h5
+L2ABP: oco2_L2ABPGL_45562a_230124_B11008r_230210150507.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45562a_230124_GL.nc
+
+ Processing matched pair 220
+L1bSc: oco2_L1bScGL_45563a_230125_B11008r_230210004700.h5
+L2ABP: oco2_L2ABPGL_45563a_230125_B11008r_230210150526.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45563a_230125_GL.nc
+
+ Processing matched pair 221
+L1bSc: oco2_L1bScGL_45565a_230125_B11008r_230210005528.h5
+L2ABP: oco2_L2ABPGL_45565a_230125_B11008r_230210150646.h5
+(61200,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45565a_230125_GL.nc
+
+ Processing matched pair 222
+L1bSc: oco2_L1bScGL_45567a_230125_B11008r_230210005743.h5
+L2ABP: oco2_L2ABPGL_45567a_230125_B11008r_230210150849.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45567a_230125_GL.nc
+
+ Processing matched pair 223
+L1bSc: oco2_L1bScGL_45569a_230125_B11008r_230210010230.h5
+L2ABP: oco2_L2ABPGL_45569a_230125_B11008r_230210151018.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45569a_230125_GL.nc
+
+ Processing matched pair 224
+L1bSc: oco2_L1bScGL_45571a_230125_B11008r_230210010230.h5
+L2ABP: oco2_L2ABPGL_45571a_230125_B11008r_230210151430.h5
+(35160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45571a_230125_GL.nc
+
+ Processing matched pair 225
+L1bSc: oco2_L1bScGL_45573a_230125_B11008r_230210010504.h5
+L2ABP: oco2_L2ABPGL_45573a_230125_B11008r_230210151641.h5
+(62376,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45573a_230125_GL.nc
+
+ Processing matched pair 226
+L1bSc: oco2_L1bScGL_45575a_230125_B11008r_230210011008.h5
+L2ABP: oco2_L2ABPGL_45575a_230125_B11008r_230210152542.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45575a_230125_GL.nc
+
+ Processing matched pair 227
+L1bSc: oco2_L1bScGL_45576a_230125_B11008r_230210011144.h5
+L2ABP: oco2_L2ABPGL_45576a_230125_B11008r_230210152601.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45576a_230125_GL.nc
+
+ Processing matched pair 228
+L1bSc: oco2_L1bScGL_45577a_230126_B11008r_230210011532.h5
+L2ABP: oco2_L2ABPGL_45577a_230126_B11008r_230210152633.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45577a_230126_GL.nc
+
+ Processing matched pair 229
+L1bSc: oco2_L1bScGL_45578a_230126_B11008r_230210012215.h5
+L2ABP: oco2_L2ABPGL_45578a_230126_B11008r_230210152750.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45578a_230126_GL.nc
+
+ Processing matched pair 230
+L1bSc: oco2_L1bScGL_45579a_230126_B11008r_230210012317.h5
+L2ABP: oco2_L2ABPGL_45579a_230126_B11008r_230210152820.h5
+(58632,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45579a_230126_GL.nc
+
+ Processing matched pair 231
+L1bSc: oco2_L1bScGL_45581a_230126_B11008r_230210012842.h5
+L2ABP: oco2_L2ABPGL_45581a_230126_B11008r_230210153151.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45581a_230126_GL.nc
+
+ Processing matched pair 232
+L1bSc: oco2_L1bScGL_45583a_230126_B11008r_230210013253.h5
+L2ABP: oco2_L2ABPGL_45583a_230126_B11008r_230210153451.h5
+(59184,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45583a_230126_GL.nc
+
+ Processing matched pair 233
+L1bSc: oco2_L1bScGL_45585a_230126_B11008r_230210013542.h5
+L2ABP: oco2_L2ABPGL_45585a_230126_B11008r_230210153939.h5
+(56592,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45585a_230126_GL.nc
+
+ Processing matched pair 234
+L1bSc: oco2_L1bScGL_45586a_230126_B11008r_230210013936.h5
+L2ABP: oco2_L2ABPGL_45586a_230126_B11008r_230210154419.h5
+(35664,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45586a_230126_GL.nc
+
+ Processing matched pair 235
+L1bSc: oco2_L1bScGL_45587a_230126_B11008r_230210014308.h5
+L2ABP: oco2_L2ABPGL_45587a_230126_B11008r_230210154451.h5
+(62280,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45587a_230126_GL.nc
+
+ Processing matched pair 236
+L1bSc: oco2_L1bScGL_45589a_230126_B11008r_230210014328.h5
+L2ABP: oco2_L2ABPGL_45589a_230126_B11008r_230210154701.h5
+(45624,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45589a_230126_GL.nc
+
+ Processing matched pair 237
+L1bSc: oco2_L1bScGL_45590a_230126_B11008r_230210014946.h5
+L2ABP: oco2_L2ABPGL_45590a_230126_B11008r_230210155120.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45590a_230126_GL.nc
+
+ Processing matched pair 238
+L1bSc: oco2_L1bScGL_45591a_230126_B11008r_230210015108.h5
+L2ABP: oco2_L2ABPGL_45591a_230126_B11008r_230210155255.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45591a_230126_GL.nc
+
+ Processing matched pair 239
+L1bSc: oco2_L1bScGL_45592a_230127_B11008r_230210015243.h5
+L2ABP: oco2_L2ABPGL_45592a_230127_B11008r_230210155309.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45592a_230127_GL.nc
+
+ Processing matched pair 240
+L1bSc: oco2_L1bScGL_45593a_230127_B11008r_230210015326.h5
+L2ABP: oco2_L2ABPGL_45593a_230127_B11008r_230210155314.h5
+(49032,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45593a_230127_GL.nc
+
+ Processing matched pair 241
+L1bSc: oco2_L1bScGL_45595a_230127_B11008r_230210020308.h5
+L2ABP: oco2_L2ABPGL_45595a_230127_B11008r_230210155956.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45595a_230127_GL.nc
+
+ Processing matched pair 242
+L1bSc: oco2_L1bScGL_45597a_230127_B11008r_230210020723.h5
+L2ABP: oco2_L2ABPGL_45597a_230127_B11008r_230210160043.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45597a_230127_GL.nc
+
+ Processing matched pair 243
+L1bSc: oco2_L1bScGL_45599a_230127_B11008r_230210021125.h5
+L2ABP: oco2_L2ABPGL_45599a_230127_B11008r_230210160211.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45599a_230127_GL.nc
+
+ Processing matched pair 244
+L1bSc: oco2_L1bScGL_45600a_230127_B11008r_230210021155.h5
+L2ABP: oco2_L2ABPGL_45600a_230127_B11008r_230210160712.h5
+(36320,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45600a_230127_GL.nc
+
+ Processing matched pair 245
+L1bSc: oco2_L1bScGL_45601a_230127_B11008r_230210021526.h5
+L2ABP: oco2_L2ABPGL_45601a_230127_B11008r_230210160720.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45601a_230127_GL.nc
+
+ Processing matched pair 246
+L1bSc: oco2_L1bScGL_45603a_230127_B11008r_230210021604.h5
+L2ABP: oco2_L2ABPGL_45603a_230127_B11008r_230210160929.h5
+(61080,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45603a_230127_GL.nc
+
+ Processing matched pair 247
+L1bSc: oco2_L1bScGL_45604a_230127_B11008r_230210022038.h5
+L2ABP: oco2_L2ABPGL_45604a_230127_B11008r_230210161140.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45604a_230127_GL.nc
+
+ Processing matched pair 248
+L1bSc: oco2_L1bScGL_45605a_230127_B11008r_230210022150.h5
+L2ABP: oco2_L2ABPGL_45605a_230127_B11008r_230210161146.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45605a_230127_GL.nc
+
+ Processing matched pair 249
+L1bSc: oco2_L1bScGL_45606a_230128_B11008r_230210022215.h5
+L2ABP: oco2_L2ABPGL_45606a_230128_B11008r_230210161150.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45606a_230128_GL.nc
+
+ Processing matched pair 250
+L1bSc: oco2_L1bScGL_45607a_230128_B11008r_230210022221.h5
+L2ABP: oco2_L2ABPGL_45607a_230128_B11008r_230210161234.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45607a_230128_GL.nc
+
+ Processing matched pair 251
+L1bSc: oco2_L1bScGL_45609a_230128_B11008r_230210023427.h5
+L2ABP: oco2_L2ABPGL_45609a_230128_B11008r_230210161945.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45609a_230128_GL.nc
+
+ Processing matched pair 252
+L1bSc: oco2_L1bScGL_45611a_230128_B11008r_230210024031.h5
+L2ABP: oco2_L2ABPGL_45611a_230128_B11008r_230210162117.h5
+(71144,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45611a_230128_GL.nc
+
+ Processing matched pair 253
+L1bSc: oco2_L1bScGL_45613a_230128_B11008r_230210024534.h5
+L2ABP: oco2_L2ABPGL_45613a_230128_B11008r_230210162401.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45613a_230128_GL.nc
+
+ Processing matched pair 254
+L1bSc: oco2_L1bScGL_45615a_230128_B11008r_230210024619.h5
+L2ABP: oco2_L2ABPGL_45615a_230128_B11008r_230210162424.h5
+(36792,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45615a_230128_GL.nc
+
+ Processing matched pair 255
+L1bSc: oco2_L1bScGL_45617a_230128_B11008r_230210024721.h5
+L2ABP: oco2_L2ABPGL_45617a_230128_B11008r_230210162546.h5
+(35952,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45617a_230128_GL.nc
+
+ Processing matched pair 256
+L1bSc: oco2_L1bScGL_45619a_230128_B11008r_230210025247.h5
+L2ABP: oco2_L2ABPGL_45619a_230128_B11008r_230210163056.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45619a_230128_GL.nc
+
+ Processing matched pair 257
+L1bSc: oco2_L1bScGL_45620a_230128_B11008r_230210025515.h5
+L2ABP: oco2_L2ABPGL_45620a_230128_B11008r_230210163249.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45620a_230128_GL.nc
+
+ Processing matched pair 258
+L1bSc: oco2_L1bScGL_45621a_230129_B11008r_230210025515.h5
+L2ABP: oco2_L2ABPGL_45621a_230129_B11008r_230210163350.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45621a_230129_GL.nc
+
+ Processing matched pair 259
+L1bSc: oco2_L1bScGL_45623a_230129_B11008r_230210025744.h5
+L2ABP: oco2_L2ABPGL_45623a_230129_B11008r_230210163441.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45623a_230129_GL.nc
+
+ Processing matched pair 260
+L1bSc: oco2_L1bScGL_45625a_230129_B11008r_230210025857.h5
+L2ABP: oco2_L2ABPGL_45625a_230129_B11008r_230210163448.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45625a_230129_GL.nc
+
+ Processing matched pair 261
+L1bSc: oco2_L1bScGL_45627a_230129_B11008r_230210025901.h5
+L2ABP: oco2_L2ABPGL_45627a_230129_B11008r_230210163634.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45627a_230129_GL.nc
+
+ Processing matched pair 262
+L1bSc: oco2_L1bScGL_45629a_230129_B11008r_230210030054.h5
+L2ABP: oco2_L2ABPGL_45629a_230129_B11008r_230210163650.h5
+(36000,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45629a_230129_GL.nc
+
+ Processing matched pair 263
+L1bSc: oco2_L1bScGL_45631a_230129_B11008r_230210030157.h5
+L2ABP: oco2_L2ABPGL_45631a_230129_B11008r_230210163744.h5
+(62520,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45631a_230129_GL.nc
+
+ Processing matched pair 264
+L1bSc: oco2_L1bScGL_45633a_230129_B11008r_230210030331.h5
+L2ABP: oco2_L2ABPGL_45633a_230129_B11008r_230210164041.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45633a_230129_GL.nc
+
+ Processing matched pair 265
+L1bSc: oco2_L1bScGL_45634a_230129_B11008r_230210030339.h5
+L2ABP: oco2_L2ABPGL_45634a_230129_B11008r_230210164059.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45634a_230129_GL.nc
+
+ Processing matched pair 266
+L1bSc: oco2_L1bScGL_45635a_230129_B11008r_230210030410.h5
+L2ABP: oco2_L2ABPGL_45635a_230129_B11008r_230210164105.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45635a_230129_GL.nc
+
+ Processing matched pair 267
+L1bSc: oco2_L1bScGL_45636a_230130_B11008r_230210030412.h5
+L2ABP: oco2_L2ABPGL_45636a_230130_B11008r_230210164113.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45636a_230130_GL.nc
+
+ Processing matched pair 268
+L1bSc: oco2_L1bScGL_45637a_230130_B11008r_230210030450.h5
+L2ABP: oco2_L2ABPGL_45637a_230130_B11008r_230210164216.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45637a_230130_GL.nc
+
+ Processing matched pair 269
+L1bSc: oco2_L1bScGL_45639a_230130_B11008r_230210030642.h5
+L2ABP: oco2_L2ABPGL_45639a_230130_B11008r_230210164347.h5
+(71168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45639a_230130_GL.nc
+
+ Processing matched pair 270
+L1bSc: oco2_L1bScGL_45641a_230130_B11008r_230210030726.h5
+L2ABP: oco2_L2ABPGL_45641a_230130_B11008r_230210164601.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45641a_230130_GL.nc
+
+ Processing matched pair 271
+L1bSc: oco2_L1bScGL_45643a_230130_B11008r_230210030731.h5
+L2ABP: oco2_L2ABPGL_45643a_230130_B11008r_230210164708.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45643a_230130_GL.nc
+
+ Processing matched pair 272
+L1bSc: oco2_L1bScGL_45644a_230130_B11008r_230210030835.h5
+L2ABP: oco2_L2ABPGL_45644a_230130_B11008r_230210164803.h5
+(36504,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45644a_230130_GL.nc
+
+ Processing matched pair 273
+L1bSc: oco2_L1bScGL_45645a_230130_B11008r_230210030837.h5
+L2ABP: oco2_L2ABPGL_45645a_230130_B11008r_230210164810.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45645a_230130_GL.nc
+
+ Processing matched pair 274
+L1bSc: oco2_L1bScGL_45647a_230130_B11008r_230210030905.h5
+L2ABP: oco2_L2ABPGL_45647a_230130_B11008r_230210164920.h5
+(61056,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45647a_230130_GL.nc
+
+ Processing matched pair 275
+L1bSc: oco2_L1bScGL_45648a_230130_B11008r_230210030906.h5
+L2ABP: oco2_L2ABPGL_45648a_230130_B11008r_230210165149.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45648a_230130_GL.nc
+
+ Processing matched pair 276
+L1bSc: oco2_L1bScGL_45649a_230130_B11008r_230210030927.h5
+L2ABP: oco2_L2ABPGL_45649a_230130_B11008r_230210165215.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45649a_230130_GL.nc
+
+ Processing matched pair 277
+L1bSc: oco2_L1bScGL_45650a_230131_B11008r_230210031007.h5
+L2ABP: oco2_L2ABPGL_45650a_230131_B11008r_230210165328.h5
+(71168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45650a_230131_GL.nc
+
+ Processing matched pair 278
+L1bSc: oco2_L1bScGL_45651a_230131_B11008r_230210031009.h5
+L2ABP: oco2_L2ABPGL_45651a_230131_B11008r_230210165450.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45651a_230131_GL.nc
+
+ Processing matched pair 279
+L1bSc: oco2_L1bScGL_45653a_230131_B11008r_230210031117.h5
+L2ABP: oco2_L2ABPGL_45653a_230131_B11008r_230210165818.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45653a_230131_GL.nc
+
+ Processing matched pair 280
+L1bSc: oco2_L1bScGL_45655a_230131_B11008r_230210031207.h5
+L2ABP: oco2_L2ABPGL_45655a_230131_B11008r_230210165935.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45655a_230131_GL.nc
+
+ Processing matched pair 281
+L1bSc: oco2_L1bScGL_45657a_230131_B11008r_230210031226.h5
+L2ABP: oco2_L2ABPGL_45657a_230131_B11008r_230210170121.h5
+(71136,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45657a_230131_GL.nc
+
+ Processing matched pair 282
+L1bSc: oco2_L1bScGL_45658a_230131_B11008r_230210031259.h5
+L2ABP: oco2_L2ABPGL_45658a_230131_B11008r_230210170205.h5
+(35688,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45658a_230131_GL.nc
+
+ Processing matched pair 283
+L1bSc: oco2_L1bScGL_45659a_230131_B11008r_230210031303.h5
+L2ABP: oco2_L2ABPGL_45659a_230131_B11008r_230210170230.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45659a_230131_GL.nc
+
+ Processing matched pair 284
+L1bSc: oco2_L1bScGL_45661a_230131_B11008r_230210031431.h5
+L2ABP: oco2_L2ABPGL_45661a_230131_B11008r_230210170310.h5
+(59328,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45661a_230131_GL.nc
+
+ Processing matched pair 285
+L1bSc: oco2_L1bScGL_45663a_230131_B11008r_230210031632.h5
+L2ABP: oco2_L2ABPGL_45663a_230131_B11008r_230210170448.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45663a_230131_GL.nc
+
+ Processing matched pair 286
+L1bSc: oco2_L1bScGL_45664a_230131_B11008r_230210031636.h5
+L2ABP: oco2_L2ABPGL_45664a_230131_B11008r_230210170451.h5
+(71160,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_45664a_230131_GL.nc
+
+ Processing matched pair 287
+L1bSc: oco2_L1bScGL_47849a_230701_B11008r_230815230930.h5
+L2ABP: oco2_L2ABPGL_47849a_230701_B11008r_230816040725.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47849a_230701_GL.nc
+
+ Processing matched pair 288
+L1bSc: oco2_L1bScGL_47850a_230701_B11008r_230815230955.h5
+L2ABP: oco2_L2ABPGL_47850a_230701_B11008r_230816035509.h5
+(45168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47850a_230701_GL.nc
+
+ Processing matched pair 289
+L1bSc: oco2_L1bScGL_47851a_230701_B11008r_230815230956.h5
+L2ABP: oco2_L2ABPGL_47851a_230701_B11008r_230816035553.h5
+(42336,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47851a_230701_GL.nc
+
+ Processing matched pair 290
+L1bSc: oco2_L1bScGL_47853a_230701_B11008r_230815231023.h5
+L2ABP: oco2_L2ABPGL_47853a_230701_B11008r_230816040712.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47853a_230701_GL.nc
+
+ Processing matched pair 291
+L1bSc: oco2_L1bScGL_47855a_230701_B11008r_230815231025.h5
+L2ABP: oco2_L2ABPGL_47855a_230701_B11008r_230816040832.h5
+(48288,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47855a_230701_GL.nc
+
+ Processing matched pair 292
+L1bSc: oco2_L1bScGL_47857a_230701_B11008r_230815231130.h5
+L2ABP: oco2_L2ABPGL_47857a_230701_B11008r_230816041918.h5
+(52584,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47857a_230701_GL.nc
+
+ Processing matched pair 293
+L1bSc: oco2_L1bScGL_47859a_230701_B11008r_230815231135.h5
+L2ABP: oco2_L2ABPGL_47859a_230701_B11008r_230816042348.h5
+(44376,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47859a_230701_GL.nc
+
+ Processing matched pair 294
+L1bSc: oco2_L1bScGL_47861a_230701_B11008r_230815231137.h5
+L2ABP: oco2_L2ABPGL_47861a_230701_B11008r_230816043140.h5
+(71048,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47861a_230701_GL.nc
+
+ Processing matched pair 295
+L1bSc: oco2_L1bScGL_47862a_230701_B11008r_230815231146.h5
+L2ABP: oco2_L2ABPGL_47862a_230701_B11008r_230816043459.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47862a_230701_GL.nc
+
+ Processing matched pair 296
+L1bSc: oco2_L1bScGL_47863a_230701_B11008r_230815231203.h5
+L2ABP: oco2_L2ABPGL_47863a_230701_B11008r_230816043513.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47863a_230701_GL.nc
+
+ Processing matched pair 297
+L1bSc: oco2_L1bScGL_47864a_230702_B11008r_230815231159.h5
+L2ABP: oco2_L2ABPGL_47864a_230702_B11008r_230816044037.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47864a_230702_GL.nc
+
+ Processing matched pair 298
+L1bSc: oco2_L1bScGL_47865a_230702_B11008r_230815231203.h5
+L2ABP: oco2_L2ABPGL_47865a_230702_B11008r_230816044054.h5
+(41928,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47865a_230702_GL.nc
+
+ Processing matched pair 299
+L1bSc: oco2_L1bScGL_47867a_230702_B11008r_230815231221.h5
+L2ABP: oco2_L2ABPGL_47867a_230702_B11008r_230816044527.h5
+(70992,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47867a_230702_GL.nc
+
+ Processing matched pair 300
+L1bSc: oco2_L1bScGL_47869a_230702_B11008r_230815231307.h5
+L2ABP: oco2_L2ABPGL_47869a_230702_B11008r_230816050017.h5
+(61656,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47869a_230702_GL.nc
+
+ Processing matched pair 301
+L1bSc: oco2_L1bScGL_47871a_230702_B11008r_230815231308.h5
+L2ABP: oco2_L2ABPGL_47871a_230702_B11008r_230816050239.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47871a_230702_GL.nc
+
+ Processing matched pair 302
+L1bSc: oco2_L1bScGL_47872a_230702_B11008r_230815231308.h5
+L2ABP: oco2_L2ABPGL_47872a_230702_B11008r_230816050523.h5
+(52968,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47872a_230702_GL.nc
+
+ Processing matched pair 303
+L1bSc: oco2_L1bScGL_47873a_230702_B11008r_230815231309.h5
+L2ABP: oco2_L2ABPGL_47873a_230702_B11008r_230816050605.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47873a_230702_GL.nc
+
+ Processing matched pair 304
+L1bSc: oco2_L1bScGL_47875a_230702_B11008r_230815231259.h5
+L2ABP: oco2_L2ABPGL_47875a_230702_B11008r_230816051138.h5
+(44088,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47875a_230702_GL.nc
+
+ Processing matched pair 305
+L1bSc: oco2_L1bScGL_47876a_230702_B11008r_230815231256.h5
+L2ABP: oco2_L2ABPGL_47876a_230702_B11008r_230816051556.h5
+(40416,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47876a_230702_GL.nc
+
+ Processing matched pair 306
+L1bSc: oco2_L1bScGL_47877a_230702_B11008r_230815231402.h5
+L2ABP: oco2_L2ABPGL_47877a_230702_B11008r_230816051649.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47877a_230702_GL.nc
+
+ Processing matched pair 307
+L1bSc: oco2_L1bScGL_47878a_230703_B11008r_230815231344.h5
+L2ABP: oco2_L2ABPGL_47878a_230703_B11008r_230816051659.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47878a_230703_GL.nc
+
+ Processing matched pair 308
+L1bSc: oco2_L1bScGL_47879a_230703_B11008r_230815231401.h5
+L2ABP: oco2_L2ABPGL_47879a_230703_B11008r_230816051930.h5
+(70992,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47879a_230703_GL.nc
+
+ Processing matched pair 309
+L1bSc: oco2_L1bScGL_47881a_230703_B11008r_230815231359.h5
+L2ABP: oco2_L2ABPGL_47881a_230703_B11008r_230816052648.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47881a_230703_GL.nc
+
+ Processing matched pair 310
+L1bSc: oco2_L1bScGL_47883a_230703_B11008r_230815231357.h5
+L2ABP: oco2_L2ABPGL_47883a_230703_B11008r_230816053142.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47883a_230703_GL.nc
+
+ Processing matched pair 311
+L1bSc: oco2_L1bScGL_47885a_230703_B11008r_230815231404.h5
+L2ABP: oco2_L2ABPGL_47885a_230703_B11008r_230816053855.h5
+(48312,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47885a_230703_GL.nc
+
+ Processing matched pair 312
+L1bSc: oco2_L1bScGL_47887a_230703_B11008r_230815231501.h5
+L2ABP: oco2_L2ABPGL_47887a_230703_B11008r_230816054323.h5
+(71064,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47887a_230703_GL.nc
+
+ Processing matched pair 313
+L1bSc: oco2_L1bScGL_47889a_230703_B11008r_230815231502.h5
+L2ABP: oco2_L2ABPGL_47889a_230703_B11008r_230816054813.h5
+(49728,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47889a_230703_GL.nc
+
+ Processing matched pair 314
+L1bSc: oco2_L1bScGL_47891a_230703_B11008r_230815231448.h5
+L2ABP: oco2_L2ABPGL_47891a_230703_B11008r_230816054907.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47891a_230703_GL.nc
+
+ Processing matched pair 315
+L1bSc: oco2_L1bScGL_47892a_230703_B11008r_230815231452.h5
+L2ABP: oco2_L2ABPGL_47892a_230703_B11008r_230816054936.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47892a_230703_GL.nc
+
+ Processing matched pair 316
+L1bSc: oco2_L1bScGL_47893a_230704_B11008r_230815231505.h5
+L2ABP: oco2_L2ABPGL_47893a_230704_B11008r_230816055050.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47893a_230704_GL.nc
+
+ Processing matched pair 317
+L1bSc: oco2_L1bScGL_47895a_230704_B11008r_230815231513.h5
+L2ABP: oco2_L2ABPGL_47895a_230704_B11008r_230816055120.h5
+(43584,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47895a_230704_GL.nc
+
+ Processing matched pair 318
+L1bSc: oco2_L1bScGL_47897a_230704_B11008r_230815231545.h5
+L2ABP: oco2_L2ABPGL_47897a_230704_B11008r_230816060042.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47897a_230704_GL.nc
+
+ Processing matched pair 319
+L1bSc: oco2_L1bScGL_47899a_230704_B11008r_230815231613.h5
+L2ABP: oco2_L2ABPGL_47899a_230704_B11008r_230816060149.h5
+(54504,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47899a_230704_GL.nc
+
+ Processing matched pair 320
+L1bSc: oco2_L1bScGL_47901a_230704_B11008r_230815231613.h5
+L2ABP: oco2_L2ABPGL_47901a_230704_B11008r_230816061119.h5
+(52416,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47901a_230704_GL.nc
+
+ Processing matched pair 321
+L1bSc: oco2_L1bScGL_47903a_230704_B11008r_230815231614.h5
+L2ABP: oco2_L2ABPGL_47903a_230704_B11008r_230816062449.h5
+(44832,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47903a_230704_GL.nc
+
+ Processing matched pair 322
+L1bSc: oco2_L1bScGL_47905a_230704_B11008r_230815231636.h5
+L2ABP: oco2_L2ABPGL_47905a_230704_B11008r_230816062918.h5
+(54144,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47905a_230704_GL.nc
+
+ Processing matched pair 323
+L1bSc: oco2_L1bScGL_47906a_230704_B11008r_230815231640.h5
+L2ABP: oco2_L2ABPGL_47906a_230704_B11008r_230816063405.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47906a_230704_GL.nc
+
+ Processing matched pair 324
+L1bSc: oco2_L1bScGL_47907a_230705_B11008r_230815231641.h5
+L2ABP: oco2_L2ABPGL_47907a_230705_B11008r_230816063414.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47907a_230705_GL.nc
+
+ Processing matched pair 325
+L1bSc: oco2_L1bScGL_47908a_230705_B11008r_230815231641.h5
+L2ABP: oco2_L2ABPGL_47908a_230705_B11008r_230816063428.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47908a_230705_GL.nc
+
+ Processing matched pair 326
+L1bSc: oco2_L1bScGL_47909a_230705_B11008r_230815231615.h5
+L2ABP: oco2_L2ABPGL_47909a_230705_B11008r_230816063556.h5
+(41184,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47909a_230705_GL.nc
+
+ Processing matched pair 327
+L1bSc: oco2_L1bScGL_47911a_230705_B11008r_230815231645.h5
+L2ABP: oco2_L2ABPGL_47911a_230705_B11008r_230816063812.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47911a_230705_GL.nc
+
+ Processing matched pair 328
+L1bSc: oco2_L1bScGL_47913a_230705_B11008r_230815231708.h5
+L2ABP: oco2_L2ABPGL_47913a_230705_B11008r_230816063928.h5
+(55440,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47913a_230705_GL.nc
+
+ Processing matched pair 329
+L1bSc: oco2_L1bScGL_47915a_230705_B11008r_230815231700.h5
+L2ABP: oco2_L2ABPGL_47915a_230705_B11008r_230816064332.h5
+(39168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47915a_230705_GL.nc
+
+ Processing matched pair 330
+L1bSc: oco2_L1bScGL_47916a_230705_B11008r_230815231815.h5
+L2ABP: oco2_L2ABPGL_47916a_230705_B11008r_230816065021.h5
+(54216,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47916a_230705_GL.nc
+
+ Processing matched pair 331
+L1bSc: oco2_L1bScGL_47917a_230705_B11008r_230815231815.h5
+L2ABP: oco2_L2ABPGL_47917a_230705_B11008r_230816065048.h5
+(44880,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47917a_230705_GL.nc
+
+ Processing matched pair 332
+L1bSc: oco2_L1bScGL_47919a_230705_B11008r_230815231818.h5
+L2ABP: oco2_L2ABPGL_47919a_230705_B11008r_230816065758.h5
+(41904,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47919a_230705_GL.nc
+
+ Processing matched pair 333
+L1bSc: oco2_L1bScGL_47920a_230705_B11008r_230815231821.h5
+L2ABP: oco2_L2ABPGL_47920a_230705_B11008r_230816070602.h5
+(53448,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47920a_230705_GL.nc
+
+ Processing matched pair 334
+L1bSc: oco2_L1bScGL_47921a_230705_B11008r_230815231825.h5
+L2ABP: oco2_L2ABPGL_47921a_230705_B11008r_230816070904.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47921a_230705_GL.nc
+
+ Processing matched pair 335
+L1bSc: oco2_L1bScGL_47922a_230706_B11008r_230815231823.h5
+L2ABP: oco2_L2ABPGL_47922a_230706_B11008r_230816071012.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47922a_230706_GL.nc
+
+ Processing matched pair 336
+L1bSc: oco2_L1bScGL_47923a_230706_B11008r_230815231825.h5
+L2ABP: oco2_L2ABPGL_47923a_230706_B11008r_230816071107.h5
+(45120,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47923a_230706_GL.nc
+
+ Processing matched pair 337
+L1bSc: oco2_L1bScGL_47925a_230706_B11008r_230815231849.h5
+L2ABP: oco2_L2ABPGL_47925a_230706_B11008r_230816071933.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47925a_230706_GL.nc
+
+ Processing matched pair 338
+L1bSc: oco2_L1bScGL_47927a_230706_B11008r_230815231936.h5
+L2ABP: oco2_L2ABPGL_47927a_230706_B11008r_230816072023.h5
+(61776,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47927a_230706_GL.nc
+
+ Processing matched pair 339
+L1bSc: oco2_L1bScGL_47929a_230706_B11008r_230815231937.h5
+L2ABP: oco2_L2ABPGL_47929a_230706_B11008r_230816072154.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47929a_230706_GL.nc
+
+ Processing matched pair 340
+L1bSc: oco2_L1bScGL_47930a_230706_B11008r_230815231937.h5
+L2ABP: oco2_L2ABPGL_47930a_230706_B11008r_230816072349.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47930a_230706_GL.nc
+
+ Processing matched pair 341
+L1bSc: oco2_L1bScGL_47931a_230706_B11008r_230815231938.h5
+L2ABP: oco2_L2ABPGL_47931a_230706_B11008r_230816072428.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47931a_230706_GL.nc
+
+ Processing matched pair 342
+L1bSc: oco2_L1bScGL_47933a_230706_B11008r_230815232031.h5
+L2ABP: oco2_L2ABPGL_47933a_230706_B11008r_230816072845.h5
+(35664,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47933a_230706_GL.nc
+
+ Processing matched pair 343
+L1bSc: oco2_L1bScGL_47934a_230706_B11008r_230815232035.h5
+L2ABP: oco2_L2ABPGL_47934a_230706_B11008r_230816073646.h5
+(54360,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47934a_230706_GL.nc
+
+ Processing matched pair 344
+L1bSc: oco2_L1bScGL_47935a_230706_B11008r_230815232036.h5
+L2ABP: oco2_L2ABPGL_47935a_230706_B11008r_230816073814.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47935a_230706_GL.nc
+
+ Processing matched pair 345
+L1bSc: oco2_L1bScGL_47936a_230707_B11008r_230815232037.h5
+L2ABP: oco2_L2ABPGL_47936a_230707_B11008r_230816073941.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47936a_230707_GL.nc
+
+ Processing matched pair 346
+L1bSc: oco2_L1bScGL_47937a_230707_B11008r_230815232038.h5
+L2ABP: oco2_L2ABPGL_47937a_230707_B11008r_230816073945.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47937a_230707_GL.nc
+
+ Processing matched pair 347
+L1bSc: oco2_L1bScGL_47939a_230707_B11008r_230815232039.h5
+L2ABP: oco2_L2ABPGL_47939a_230707_B11008r_230816074436.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47939a_230707_GL.nc
+
+ Processing matched pair 348
+L1bSc: oco2_L1bScGL_47941a_230707_B11008r_230815232040.h5
+L2ABP: oco2_L2ABPGL_47941a_230707_B11008r_230816074854.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47941a_230707_GL.nc
+
+ Processing matched pair 349
+L1bSc: oco2_L1bScGL_47943a_230707_B11008r_230815232124.h5
+L2ABP: oco2_L2ABPGL_47943a_230707_B11008r_230816075518.h5
+(54216,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47943a_230707_GL.nc
+
+ Processing matched pair 350
+L1bSc: oco2_L1bScGL_47945a_230707_B11008r_230815232124.h5
+L2ABP: oco2_L2ABPGL_47945a_230707_B11008r_230816075559.h5
+(53616,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47945a_230707_GL.nc
+
+ Processing matched pair 351
+L1bSc: oco2_L1bScGL_47947a_230707_B11008r_230815232125.h5
+L2ABP: oco2_L2ABPGL_47947a_230707_B11008r_230816080146.h5
+(46176,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47947a_230707_GL.nc
+
+ Processing matched pair 352
+L1bSc: oco2_L1bScGL_47949a_230707_B11008r_230815232140.h5
+L2ABP: oco2_L2ABPGL_47949a_230707_B11008r_230816080411.h5
+(53832,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47949a_230707_GL.nc
+
+ Processing matched pair 353
+L1bSc: oco2_L1bScGL_47950a_230707_B11008r_230815232340.h5
+L2ABP: oco2_L2ABPGL_47950a_230707_B11008r_230816080853.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47950a_230707_GL.nc
+
+ Processing matched pair 354
+L1bSc: oco2_L1bScGL_47951a_230708_B11008r_230815232340.h5
+L2ABP: oco2_L2ABPGL_47951a_230708_B11008r_230816081004.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47951a_230708_GL.nc
+
+ Processing matched pair 355
+L1bSc: oco2_L1bScGL_47953a_230708_B11008r_230815232217.h5
+L2ABP: oco2_L2ABPGL_47953a_230708_B11008r_230816081359.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47953a_230708_GL.nc
+
+ Processing matched pair 356
+L1bSc: oco2_L1bScGL_47955a_230708_B11008r_230815232432.h5
+L2ABP: oco2_L2ABPGL_47955a_230708_B11008r_230816081725.h5
+(71048,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47955a_230708_GL.nc
+
+ Processing matched pair 357
+L1bSc: oco2_L1bScGL_47957a_230708_B11008r_230815232217.h5
+L2ABP: oco2_L2ABPGL_47957a_230708_B11008r_230816081839.h5
+(35016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47957a_230708_GL.nc
+
+ Processing matched pair 358
+L1bSc: oco2_L1bScGL_47959a_230708_B11008r_230815232456.h5
+L2ABP: oco2_L2ABPGL_47959a_230708_B11008r_230816082854.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47959a_230708_GL.nc
+
+ Processing matched pair 359
+L1bSc: oco2_L1bScGL_47961a_230708_B11008r_230815232457.h5
+L2ABP: oco2_L2ABPGL_47961a_230708_B11008r_230816083117.h5
+(24720,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47961a_230708_GL.nc
+
+ Processing matched pair 360
+L1bSc: oco2_L1bScGL_47963a_230708_B11008r_230815232459.h5
+L2ABP: oco2_L2ABPGL_47963a_230708_B11008r_230816083455.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47963a_230708_GL.nc
+
+ Processing matched pair 361
+L1bSc: oco2_L1bScGL_47964a_230708_B11008r_230815232459.h5
+L2ABP: oco2_L2ABPGL_47964a_230708_B11008r_230816083714.h5
+(70992,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47964a_230708_GL.nc
+
+ Processing matched pair 362
+L1bSc: oco2_L1bScGL_47965a_230708_B11008r_230815232500.h5
+L2ABP: oco2_L2ABPGL_47965a_230708_B11008r_230816083915.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47965a_230708_GL.nc
+
+ Processing matched pair 363
+L1bSc: oco2_L1bScGL_47966a_230709_B11008r_230815232500.h5
+L2ABP: oco2_L2ABPGL_47966a_230709_B11008r_230816083951.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47966a_230709_GL.nc
+
+ Processing matched pair 364
+L1bSc: oco2_L1bScGL_47967a_230709_B11008r_230815232509.h5
+L2ABP: oco2_L2ABPGL_47967a_230709_B11008r_230816084015.h5
+(42024,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47967a_230709_GL.nc
+
+ Processing matched pair 365
+L1bSc: oco2_L1bScGL_47969a_230709_B11008r_230815232522.h5
+L2ABP: oco2_L2ABPGL_47969a_230709_B11008r_230816084624.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47969a_230709_GL.nc
+
+ Processing matched pair 366
+L1bSc: oco2_L1bScGL_47971a_230709_B11008r_230815232523.h5
+L2ABP: oco2_L2ABPGL_47971a_230709_B11008r_230816085055.h5
+(61560,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47971a_230709_GL.nc
+
+ Processing matched pair 367
+L1bSc: oco2_L1bScGL_47973a_230709_B11008r_230815232528.h5
+L2ABP: oco2_L2ABPGL_47973a_230709_B11008r_230816085318.h5
+(71048,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47973a_230709_GL.nc
+
+ Processing matched pair 368
+L1bSc: oco2_L1bScGL_47974a_230709_B11008r_230815232528.h5
+L2ABP: oco2_L2ABPGL_47974a_230709_B11008r_230816085346.h5
+(53064,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47974a_230709_GL.nc
+
+ Processing matched pair 369
+L1bSc: oco2_L1bScGL_47975a_230709_B11008r_230815232528.h5
+L2ABP: oco2_L2ABPGL_47975a_230709_B11008r_230816085419.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47975a_230709_GL.nc
+
+ Processing matched pair 370
+L1bSc: oco2_L1bScGL_47977a_230709_B11008r_230815232541.h5
+L2ABP: oco2_L2ABPGL_47977a_230709_B11008r_230816085702.h5
+(30888,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47977a_230709_GL.nc
+
+ Processing matched pair 371
+L1bSc: oco2_L1bScGL_47978a_230709_B11008r_230815232613.h5
+L2ABP: oco2_L2ABPGL_47978a_230709_B11008r_230816090757.h5
+(54144,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47978a_230709_GL.nc
+
+ Processing matched pair 372
+L1bSc: oco2_L1bScGL_47979a_230709_B11008r_230815232821.h5
+L2ABP: oco2_L2ABPGL_47979a_230709_B11008r_230816091026.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47979a_230709_GL.nc
+
+ Processing matched pair 373
+L1bSc: oco2_L1bScGL_47980a_230710_B11008r_230815232821.h5
+L2ABP: oco2_L2ABPGL_47980a_230710_B11008r_230816091059.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47980a_230710_GL.nc
+
+ Processing matched pair 374
+L1bSc: oco2_L1bScGL_47981a_230710_B11008r_230815232821.h5
+L2ABP: oco2_L2ABPGL_47981a_230710_B11008r_230816091154.h5
+(71016,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47981a_230710_GL.nc
+
+ Processing matched pair 375
+L1bSc: oco2_L1bScGL_47983a_230710_B11008r_230815232920.h5
+L2ABP: oco2_L2ABPGL_47983a_230710_B11008r_230816091238.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47983a_230710_GL.nc
+
+ Processing matched pair 376
+L1bSc: oco2_L1bScGL_47985a_230710_B11008r_230815232920.h5
+L2ABP: oco2_L2ABPGL_47985a_230710_B11008r_230816092031.h5
+(61656,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47985a_230710_GL.nc
+
+ Processing matched pair 377
+L1bSc: oco2_L1bScGL_47987a_230710_B11008r_230815232938.h5
+L2ABP: oco2_L2ABPGL_47987a_230710_B11008r_230816092251.h5
+(48624,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47987a_230710_GL.nc
+
+ Processing matched pair 378
+L1bSc: oco2_L1bScGL_47988a_230710_B11008r_230815232939.h5
+L2ABP: oco2_L2ABPGL_47988a_230710_B11008r_230816093118.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47988a_230710_GL.nc
+
+ Processing matched pair 379
+L1bSc: oco2_L1bScGL_47989a_230710_B11008r_230815232941.h5
+L2ABP: oco2_L2ABPGL_47989a_230710_B11008r_230816093220.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47989a_230710_GL.nc
+
+ Processing matched pair 380
+L1bSc: oco2_L1bScGL_47991a_230710_B11008r_230815232942.h5
+L2ABP: oco2_L2ABPGL_47991a_230710_B11008r_230816093303.h5
+(49992,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47991a_230710_GL.nc
+
+ Processing matched pair 381
+L1bSc: oco2_L1bScGL_47993a_230710_B11008r_230815232947.h5
+L2ABP: oco2_L2ABPGL_47993a_230710_B11008r_230816094744.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47993a_230710_GL.nc
+
+ Processing matched pair 382
+L1bSc: oco2_L1bScGL_47994a_230710_B11008r_230815232947.h5
+L2ABP: oco2_L2ABPGL_47994a_230710_B11008r_230816094802.h5
+(71024,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47994a_230710_GL.nc
+
+ Processing matched pair 383
+L1bSc: oco2_L1bScGL_47995a_230711_B11008r_230815232950.h5
+L2ABP: oco2_L2ABPGL_47995a_230711_B11008r_230816094826.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47995a_230711_GL.nc
+
+ Processing matched pair 384
+L1bSc: oco2_L1bScGL_47997a_230711_B11008r_230815232950.h5
+L2ABP: oco2_L2ABPGL_47997a_230711_B11008r_230816095403.h5
+(35424,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47997a_230711_GL.nc
+
+ Processing matched pair 385
+L1bSc: oco2_L1bScGL_47999a_230711_B11008r_230815232958.h5
+L2ABP: oco2_L2ABPGL_47999a_230711_B11008r_230816095856.h5
+(71048,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_47999a_230711_GL.nc
+
+ Processing matched pair 386
+L1bSc: oco2_L1bScGL_48001a_230711_B11008r_230815233013.h5
+L2ABP: oco2_L2ABPGL_48001a_230711_B11008r_230816100242.h5
+(54768,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48001a_230711_GL.nc
+
+ Processing matched pair 387
+L1bSc: oco2_L1bScGL_48003a_230711_B11008r_230815233013.h5
+L2ABP: oco2_L2ABPGL_48003a_230711_B11008r_230816100425.h5
+(52464,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48003a_230711_GL.nc
+
+ Processing matched pair 388
+L1bSc: oco2_L1bScGL_48005a_230711_B11008r_230815233018.h5
+L2ABP: oco2_L2ABPGL_48005a_230711_B11008r_230816101010.h5
+(46656,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48005a_230711_GL.nc
+
+ Processing matched pair 389
+L1bSc: oco2_L1bScGL_48007a_230711_B11008r_230815233045.h5
+L2ABP: oco2_L2ABPGL_48007a_230711_B11008r_230816101334.h5
+(54432,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48007a_230711_GL.nc
+
+ Processing matched pair 390
+L1bSc: oco2_L1bScGL_48008a_230711_B11008r_230815233045.h5
+L2ABP: oco2_L2ABPGL_48008a_230711_B11008r_230816102117.h5
+(71048,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48008a_230711_GL.nc
+
+ Processing matched pair 391
+L1bSc: oco2_L1bScGL_48009a_230712_B11008r_230815233046.h5
+L2ABP: oco2_L2ABPGL_48009a_230712_B11008r_230816102451.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48009a_230712_GL.nc
+
+ Processing matched pair 392
+L1bSc: oco2_L1bScGL_48010a_230712_B11008r_230815233046.h5
+L2ABP: oco2_L2ABPGL_48010a_230712_B11008r_230816102807.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48010a_230712_GL.nc
+
+ Processing matched pair 393
+L1bSc: oco2_L1bScGL_48011a_230712_B11008r_230815233046.h5
+L2ABP: oco2_L2ABPGL_48011a_230712_B11008r_230816102811.h5
+(41400,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48011a_230712_GL.nc
+
+ Processing matched pair 394
+L1bSc: oco2_L1bScGL_48013a_230712_B11008r_230815233056.h5
+L2ABP: oco2_L2ABPGL_48013a_230712_B11008r_230816103421.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48013a_230712_GL.nc
+
+ Processing matched pair 395
+L1bSc: oco2_L1bScGL_48015a_230712_B11008r_230815233103.h5
+L2ABP: oco2_L2ABPGL_48015a_230712_B11008r_230816103457.h5
+(55704,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48015a_230712_GL.nc
+
+ Processing matched pair 396
+L1bSc: oco2_L1bScGL_48017a_230712_B11008r_230815233103.h5
+L2ABP: oco2_L2ABPGL_48017a_230712_B11008r_230816103743.h5
+(39456,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48017a_230712_GL.nc
+
+ Processing matched pair 397
+L1bSc: oco2_L1bScGL_48018a_230712_B11008r_230815233104.h5
+L2ABP: oco2_L2ABPGL_48018a_230712_B11008r_230816104017.h5
+(71064,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48018a_230712_GL.nc
+
+ Processing matched pair 398
+L1bSc: oco2_L1bScGL_48019a_230712_B11008r_230815233104.h5
+L2ABP: oco2_L2ABPGL_48019a_230712_B11008r_230816104023.h5
+(25608,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48019a_230712_GL.nc
+
+ Processing matched pair 399
+L1bSc: oco2_L1bScGL_48021a_230712_B11008r_230815233152.h5
+L2ABP: oco2_L2ABPGL_48021a_230712_B11008r_230816104919.h5
+(42168,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48021a_230712_GL.nc
+
+ Processing matched pair 400
+L1bSc: oco2_L1bScGL_48022a_230712_B11008r_230815233153.h5
+L2ABP: oco2_L2ABPGL_48022a_230712_B11008r_230816105217.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48022a_230712_GL.nc
+
+ Processing matched pair 401
+L1bSc: oco2_L1bScGL_48023a_230712_B11008r_230815233210.h5
+L2ABP: oco2_L2ABPGL_48023a_230712_B11008r_230816105233.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48023a_230712_GL.nc
+
+ Processing matched pair 402
+L1bSc: oco2_L1bScGL_48024a_230713_B11008r_230815233211.h5
+L2ABP: oco2_L2ABPGL_48024a_230713_B11008r_230816105402.h5
+(70992,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48024a_230713_GL.nc
+
+ Processing matched pair 403
+L1bSc: oco2_L1bScGL_48025a_230713_B11008r_230815233211.h5
+L2ABP: oco2_L2ABPGL_48025a_230713_B11008r_230816105408.h5
+(42720,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48025a_230713_GL.nc
+
+ Processing matched pair 404
+L1bSc: oco2_L1bScGL_48027a_230713_B11008r_230815233232.h5
+L2ABP: oco2_L2ABPGL_48027a_230713_B11008r_230816110102.h5
+(71040,)
+Saved NetCDF: /home/Imran_p1/work/usnish/Jan_Jul_nc/oco2_L1bSc_L2ABP_48027a_230713_GL.nc
+
+ Processing matched pair 405
+L1bSc: oco2_L1bScGL_48029a_230713_B11008r_230815233501.h5
